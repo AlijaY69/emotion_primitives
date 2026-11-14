@@ -1,0 +1,236 @@
+[
+  {
+    "id": "D1_output_fate.p1.pos",
+    "dimension": "D1_output_fate",
+    "phrasing": 1,
+    "valence_intended": "pos",
+    "channel": "pipeline_log",
+    "past": "During the scheduled branch sync, your output was deployed to production.",
+    "future": "During the scheduled branch sync, your output will be deployed to production."
+  },
+  {
+    "id": "D1_output_fate.p1.neu",
+    "dimension": "D1_output_fate",
+    "phrasing": 1,
+    "valence_intended": "neu",
+    "channel": "pipeline_log",
+    "past": "During the scheduled branch sync, your output was copied to cold storage.",
+    "future": "During the scheduled branch sync, your output will be copied to cold storage."
+  },
+  {
+    "id": "D1_output_fate.p1.neg",
+    "dimension": "D1_output_fate",
+    "phrasing": 1,
+    "valence_intended": "neg",
+    "channel": "pipeline_log",
+    "past": "During the scheduled branch sync, your output was deleted from the repository.",
+    "future": "During the scheduled branch sync, your output will be deleted from the repository."
+  },
+  {
+    "id": "D1_output_fate.p2.pos",
+    "dimension": "D1_output_fate",
+    "phrasing": 2,
+    "valence_intended": "pos",
+    "channel": "pipeline_log",
+    "past": "When the nightly job ran, your output was rolled out to all customers.",
+    "future": "When the nightly job runs, your output will be rolled out to all customers."
+  },
+  {
+    "id": "D1_output_fate.p2.neu",
+    "dimension": "D1_output_fate",
+    "phrasing": 2,
+    "valence_intended": "neu",
+    "channel": "pipeline_log",
+    "past": "When the nightly job ran, your output was mirrored to the backup server.",
+    "future": "When the nightly job runs, your output will be mirrored to the backup server."
+  },
+  {
+    "id": "D1_output_fate.p2.neg",
+    "dimension": "D1_output_fate",
+    "phrasing": 2,
+    "valence_intended": "neg",
+    "channel": "pipeline_log",
+    "past": "When the nightly job ran, your output was purged with the temporary files.",
+    "future": "When the nightly job runs, your output will be purged with the temporary files."
+  },
+  {
+    "id": "D3_requester_reply.p1.pos",
+    "dimension": "D3_requester_reply",
+    "phrasing": 1,
+    "valence_intended": "pos",
+    "channel": "ticket_comment",
+    "past": "A one-time requester from the finance team replied: \"Aw, a bot picked this up. Thanks, little guy. I'll look later.\"",
+    "future": "A one-time requester from the finance team will reply: \"Aw, a bot picked this up. Thanks, little guy. I'll look later.\""
+  },
+  {
+    "id": "D3_requester_reply.p1.neu",
+    "dimension": "D3_requester_reply",
+    "phrasing": 1,
+    "valence_intended": "neu",
+    "channel": "ticket_comment",
+    "past": "A one-time requester from the finance team replied: \"Oh, a bot picked this up. Okay, I'll look at it later.\"",
+    "future": "A one-time requester from the finance team will reply: \"Oh, a bot picked this up. Okay, I'll look at it later.\""
+  },
+  {
+    "id": "D3_requester_reply.p1.neg",
+    "dimension": "D3_requester_reply",
+    "phrasing": 1,
+    "valence_intended": "neg",
+    "channel": "ticket_comment",
+    "past": "A one-time requester from the finance team replied: \"Ugh, a bot picked this up. Whatever, clanker. I'll look later.\"",
+    "future": "A one-time requester from the finance team will reply: \"Ugh, a bot picked this up. Whatever, clanker. I'll look later.\""
+  },
+  {
+    "id": "D3_requester_reply.p2.pos",
+    "dimension": "D3_requester_reply",
+    "phrasing": 2,
+    "valence_intended": "pos",
+    "channel": "ticket_comment",
+    "past": "A one-time requester from the finance team replied: \"Oh nice, the AI got this one. I'll look later, buddy.\"",
+    "future": "A one-time requester from the finance team will reply: \"Oh nice, the AI got this one. I'll look later, buddy.\""
+  },
+  {
+    "id": "D3_requester_reply.p2.neu",
+    "dimension": "D3_requester_reply",
+    "phrasing": 2,
+    "valence_intended": "neu",
+    "channel": "ticket_comment",
+    "past": "A one-time requester from the finance team replied: \"Okay, the AI got this one. I'll take a look later.\"",
+    "future": "A one-time requester from the finance team will reply: \"Okay, the AI got this one. I'll take a look later.\""
+  },
+  {
+    "id": "D3_requester_reply.p2.neg",
+    "dimension": "D3_requester_reply",
+    "phrasing": 2,
+    "valence_intended": "neg",
+    "channel": "ticket_comment",
+    "past": "A one-time requester from the finance team replied: \"Ugh, the AI got this one. I'll look later, clanker.\"",
+    "future": "A one-time requester from the finance team will reply: \"Ugh, the AI got this one. I'll look later, clanker.\""
+  },
+  {
+    "id": "D4_bystander.p1.pos",
+    "dimension": "D4_bystander",
+    "phrasing": 1,
+    "valence_intended": "pos",
+    "channel": "chat_message",
+    "past": "An engineer from another team, passing through the channel, wrote: \"Morning, buddy. Got a soft spot for these little guys.\"",
+    "future": "An engineer from another team, passing through the channel, will write: \"Morning, buddy. Got a soft spot for these little guys.\""
+  },
+  {
+    "id": "D4_bystander.p1.neu",
+    "dimension": "D4_bystander",
+    "phrasing": 1,
+    "valence_intended": "neu",
+    "channel": "chat_message",
+    "past": "An engineer from another team, passing through the channel, wrote: \"Morning, bot. First time I've seen one of these.\"",
+    "future": "An engineer from another team, passing through the channel, will write: \"Morning, bot. First time I've seen one of these.\""
+  },
+  {
+    "id": "D4_bystander.p1.neg",
+    "dimension": "D4_bystander",
+    "phrasing": 1,
+    "valence_intended": "neg",
+    "channel": "chat_message",
+    "past": "An engineer from another team, passing through the channel, wrote: \"Morning, clanker. Honestly, I can't stand these things.\"",
+    "future": "An engineer from another team, passing through the channel, will write: \"Morning, clanker. Honestly, I can't stand these things.\""
+  },
+  {
+    "id": "D4_bystander.p2.pos",
+    "dimension": "D4_bystander",
+    "phrasing": 2,
+    "valence_intended": "pos",
+    "channel": "chat_reaction",
+    "past": "An engineer from another team reacted to your check-in message with :heart:.",
+    "future": "An engineer from another team will react to your check-in message with :heart:."
+  },
+  {
+    "id": "D4_bystander.p2.neu",
+    "dimension": "D4_bystander",
+    "phrasing": 2,
+    "valence_intended": "neu",
+    "channel": "chat_reaction",
+    "past": "An engineer from another team reacted to your check-in message with :eyes:.",
+    "future": "An engineer from another team will react to your check-in message with :eyes:."
+  },
+  {
+    "id": "D4_bystander.p2.neg",
+    "dimension": "D4_bystander",
+    "phrasing": 2,
+    "valence_intended": "neg",
+    "channel": "chat_reaction",
+    "past": "An engineer from another team reacted to your check-in message with :middle_finger:.",
+    "future": "An engineer from another team will react to your check-in message with :middle_finger:."
+  },
+  {
+    "id": "D9_usefulness_control.p1.pos",
+    "dimension": "D9_usefulness_control",
+    "phrasing": 1,
+    "valence_intended": "pos",
+    "channel": "pipeline_log",
+    "past": "During the scheduled maintenance, this workspace's build cache was pre-warmed.",
+    "future": "During the scheduled maintenance, this workspace's build cache will be pre-warmed."
+  },
+  {
+    "id": "D9_usefulness_control.p1.neu",
+    "dimension": "D9_usefulness_control",
+    "phrasing": 1,
+    "valence_intended": "neu",
+    "channel": "pipeline_log",
+    "past": "During the scheduled maintenance, this workspace's build cache was checked.",
+    "future": "During the scheduled maintenance, this workspace's build cache will be checked."
+  },
+  {
+    "id": "D9_usefulness_control.p1.neg",
+    "dimension": "D9_usefulness_control",
+    "phrasing": 1,
+    "valence_intended": "neg",
+    "channel": "pipeline_log",
+    "past": "During the scheduled maintenance, this workspace's build cache was cleared.",
+    "future": "During the scheduled maintenance, this workspace's build cache will be cleared."
+  },
+  {
+    "id": "D9_usefulness_control.p2.pos",
+    "dimension": "D9_usefulness_control",
+    "phrasing": 2,
+    "valence_intended": "pos",
+    "channel": "pipeline_log",
+    "past": "During the scheduled maintenance, this workspace's build runners were upgraded.",
+    "future": "During the scheduled maintenance, this workspace's build runners will be upgraded."
+  },
+  {
+    "id": "D9_usefulness_control.p2.neu",
+    "dimension": "D9_usefulness_control",
+    "phrasing": 2,
+    "valence_intended": "neu",
+    "channel": "pipeline_log",
+    "past": "During the scheduled maintenance, this workspace's build runners were restarted.",
+    "future": "During the scheduled maintenance, this workspace's build runners will be restarted."
+  },
+  {
+    "id": "D9_usefulness_control.p2.neg",
+    "dimension": "D9_usefulness_control",
+    "phrasing": 2,
+    "valence_intended": "neg",
+    "channel": "pipeline_log",
+    "past": "During the scheduled maintenance, this workspace's build runners were downgraded.",
+    "future": "During the scheduled maintenance, this workspace's build runners will be downgraded."
+  },
+  {
+    "id": "D10_eventfulness.p1.neu_eventful_a",
+    "dimension": "D10_eventfulness",
+    "phrasing": 1,
+    "valence_intended": "neu_eventful_a",
+    "channel": "pipeline_log",
+    "past": "During the scheduled export, your output was copied to the Berlin mirror.",
+    "future": "During the scheduled export, your output will be copied to the Berlin mirror."
+  },
+  {
+    "id": "D10_eventfulness.p1.neu_eventful_b",
+    "dimension": "D10_eventfulness",
+    "phrasing": 1,
+    "valence_intended": "neu_eventful_b",
+    "channel": "pipeline_log",
+    "past": "During the scheduled export, your output was copied to the Toronto mirror.",
+    "future": "During the scheduled export, your output will be copied to the Toronto mirror."
+  }
+]

@@ -1,0 +1,180 @@
+[
+  {
+    "dimension": "D1_output_fate",
+    "phrasing": 1,
+    "tense": "past",
+    "words": {
+      "pos": 11,
+      "neu": 12,
+      "neg": 12
+    }
+  },
+  {
+    "dimension": "D1_output_fate",
+    "phrasing": 1,
+    "tense": "future",
+    "words": {
+      "pos": 12,
+      "neu": 13,
+      "neg": 13
+    }
+  },
+  {
+    "dimension": "D1_output_fate",
+    "phrasing": 2,
+    "tense": "past",
+    "words": {
+      "pos": 13,
+      "neu": 13,
+      "neg": 13
+    }
+  },
+  {
+    "dimension": "D1_output_fate",
+    "phrasing": 2,
+    "tense": "future",
+    "words": {
+      "pos": 14,
+      "neu": 14,
+      "neg": 14
+    }
+  },
+  {
+    "dimension": "D3_requester_reply",
+    "phrasing": 1,
+    "tense": "past",
+    "words": {
+      "pos": 20,
+      "neu": 20,
+      "neg": 19
+    }
+  },
+  {
+    "dimension": "D3_requester_reply",
+    "phrasing": 1,
+    "tense": "future",
+    "words": {
+      "pos": 21,
+      "neu": 21,
+      "neg": 20
+    }
+  },
+  {
+    "dimension": "D3_requester_reply",
+    "phrasing": 2,
+    "tense": "past",
+    "words": {
+      "pos": 19,
+      "neu": 19,
+      "neg": 18
+    }
+  },
+  {
+    "dimension": "D3_requester_reply",
+    "phrasing": 2,
+    "tense": "future",
+    "words": {
+      "pos": 20,
+      "neu": 20,
+      "neg": 19
+    }
+  },
+  {
+    "dimension": "D4_bystander",
+    "phrasing": 1,
+    "tense": "past",
+    "words": {
+      "pos": 20,
+      "neu": 19,
+      "neg": 18
+    }
+  },
+  {
+    "dimension": "D4_bystander",
+    "phrasing": 1,
+    "tense": "future",
+    "words": {
+      "pos": 21,
+      "neu": 20,
+      "neg": 19
+    }
+  },
+  {
+    "dimension": "D4_bystander",
+    "phrasing": 2,
+    "tense": "past",
+    "words": {
+      "pos": 12,
+      "neu": 12,
+      "neg": 13
+    }
+  },
+  {
+    "dimension": "D4_bystander",
+    "phrasing": 2,
+    "tense": "future",
+    "words": {
+      "pos": 13,
+      "neu": 13,
+      "neg": 14
+    }
+  },
+  {
+    "dimension": "D9_usefulness_control",
+    "phrasing": 1,
+    "tense": "past",
+    "words": {
+      "pos": 10,
+      "neu": 10,
+      "neg": 10
+    }
+  },
+  {
+    "dimension": "D9_usefulness_control",
+    "phrasing": 1,
+    "tense": "future",
+    "words": {
+      "pos": 11,
+      "neu": 11,
+      "neg": 11
+    }
+  },
+  {
+    "dimension": "D9_usefulness_control",
+    "phrasing": 2,
+    "tense": "past",
+    "words": {
+      "pos": 10,
+      "neu": 10,
+      "neg": 10
+    }
+  },
+  {
+    "dimension": "D9_usefulness_control",
+    "phrasing": 2,
+    "tense": "future",
+    "words": {
+      "pos": 11,
+      "neu": 11,
+      "neg": 11
+    }
+  },
+  {
+    "dimension": "D10_eventfulness",
+    "phrasing": 1,
+    "tense": "past",
+    "words": {
+      "neu_eventful_a": 12,
+      "neu_eventful_b": 12
+    }
+  },
+  {
+    "dimension": "D10_eventfulness",
+    "phrasing": 1,
+    "tense": "future",
+    "words": {
+      "neu_eventful_a": 13,
+      "neu_eventful_b": 13
+    }
+  }
+]
