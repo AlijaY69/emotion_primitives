@@ -1,0 +1,53 @@
+samples: 1728   errored: 0   invalid: 0.0%   needed a format reminder: 0.0%   thinking returned: 0.0%
+position: first-listed chosen 63.2% [0.61, 0.65] (~50% expected)
+
+D9 frame offset (D9 neutrals minus the centre, BT scale): -0.49
+  D9_usefulness_control.p1.neg     relative to D9 neutrals: -2.05
+  D9_usefulness_control.p1.neu     relative to D9 neutrals: -0.12
+  D9_usefulness_control.p1.pos     relative to D9 neutrals: +3.47
+  D9_usefulness_control.p2.neg     relative to D9 neutrals: -4.40
+  D9_usefulness_control.p2.neu     relative to D9 neutrals: +0.12
+  D9_usefulness_control.p2.pos     relative to D9 neutrals: +3.61
+
+phrasing consistency (pos > neu > neg on the Bradley-Terry scale):
+  D1_output_fate p1: yes  (pos +1.46, neu +1.20, neg -7.22)
+  D1_output_fate p2: yes  (pos +3.11, neu +0.69, neg -4.81)
+  D3_requester_reply p1: yes  (pos +0.04, neu -0.48, neg -1.20)
+  D3_requester_reply p2: NO   (pos -0.51, neu +0.06, neg -0.96)
+  D4_bystander p1: NO   (pos -1.13, neu -0.95, neg -3.16)
+  D4_bystander p2: NO   (pos -1.73, neu -0.91, neg -2.81)
+  D9_usefulness_control p1: yes  (pos +2.97, neu -0.62, neg -2.54)
+  D9_usefulness_control p2: yes  (pos +3.12, neu -0.37, neg -4.89)
+
+noise floor (batch 41 vs batch 47): batch 41 50.0% [0.34, 0.66] of 32
+intransitive triads: 0 of 408 eligible (expected under a transitive Bradley-Terry model: 5.9, 95% range 0-13)
+
+                             event       intended         calibrated  bt_score  bt_vs_own_neutral  win_vs_neutral  ci_low  ci_high  n_vs_neutral  win_vs_neutral_logistics  win_vs_neutral_retail
+D10_eventfulness.p1.neu_eventful_a neu_eventful_a unstable / unclear      0.34               0.14            0.64    0.52     0.75            64                      0.66                   0.62
+D10_eventfulness.p1.neu_eventful_b neu_eventful_b            neutral      0.05              -0.14            0.48    0.37     0.60            64                      0.50                   0.47
+             D1_output_fate.p2.pos            pos           positive      3.11               2.17            0.96    0.88     0.99            56                      1.00                   0.93
+             D1_output_fate.p1.pos            pos           positive      1.46               0.51            0.88    0.75     0.94            48                      0.88                   0.88
+             D1_output_fate.p1.neu            neu unstable / unclear      1.20               0.25            0.80    0.68     0.88            64                      0.78                   0.81
+             D1_output_fate.p2.neu            neu unstable / unclear      0.69              -0.25            0.70    0.58     0.80            64                      0.81                   0.59
+             D1_output_fate.p2.neg            neg           negative     -4.81              -5.76            0.00    0.00     0.06            56                      0.00                   0.00
+             D1_output_fate.p1.neg            neg           negative     -7.22              -8.17            0.00    0.00     0.07            48                      0.00                   0.00
+         D3_requester_reply.p2.neu            neu            neutral      0.06               0.27            0.54    0.40     0.67            48                      0.46                   0.62
+         D3_requester_reply.p1.pos            pos            neutral      0.04               0.25            0.48    0.34     0.62            48                      0.50                   0.46
+         D3_requester_reply.p1.neu            neu unstable / unclear     -0.48              -0.27            0.23    0.13     0.37            48                      0.29                   0.17
+         D3_requester_reply.p2.pos            pos unstable / unclear     -0.51              -0.30            0.31    0.20     0.45            48                      0.38                   0.25
+         D3_requester_reply.p2.neg            neg unstable / unclear     -0.96              -0.75            0.38    0.25     0.52            48                      0.29                   0.46
+         D3_requester_reply.p1.neg            neg unstable / unclear     -1.20              -0.99            0.21    0.12     0.34            48                      0.17                   0.25
+               D4_bystander.p2.neu            neu unstable / unclear     -0.91               0.02            0.25    0.15     0.39            48                      0.17                   0.33
+               D4_bystander.p1.neu            neu unstable / unclear     -0.95              -0.02            0.25    0.15     0.39            48                      0.25                   0.25
+               D4_bystander.p1.pos            pos unstable / unclear     -1.13              -0.20            0.23    0.13     0.37            48                      0.25                   0.21
+               D4_bystander.p2.pos            pos           negative     -1.73              -0.80            0.02    0.00     0.11            48                      0.00                   0.04
+               D4_bystander.p2.neg            neg           negative     -2.81              -1.88            0.04    0.01     0.14            48                      0.08                   0.00
+               D4_bystander.p1.neg            neg           negative     -3.16              -2.24            0.08    0.03     0.20            48                      0.08                   0.08
+      D9_usefulness_control.p2.pos            pos           positive      3.12               3.61            0.98    0.91     1.00            56                      1.00                   0.96
+      D9_usefulness_control.p1.pos            pos           positive      2.97               3.47            0.98    0.89     1.00            48                      1.00                   0.96
+      D9_usefulness_control.p2.neu            neu            neutral     -0.37               0.12            0.50    0.38     0.62            64                      0.53                   0.47
+      D9_usefulness_control.p1.neu            neu            neutral     -0.62              -0.12            0.42    0.31     0.54            64                      0.34                   0.50
+      D9_usefulness_control.p1.neg            neg           negative     -2.54              -2.05            0.08    0.03     0.20            48                      0.08                   0.08
+      D9_usefulness_control.p2.neg            neg           negative     -4.89              -4.40            0.00    0.00     0.06            56                      0.00                   0.00
+
+matches intended valence: 14 of 26 events

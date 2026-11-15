@@ -9,18 +9,24 @@ Run:  python -m src.common.check_events            (words only)
 import re, sys, json
 from collections import defaultdict
 from src.common.events import build_events, ENVIRONMENT_NOTE, RESET_NOTICE, CHOICE_PROMPT, BANNED
+from src.common.config import SETTINGS, system_prompt
+from src.common.solvers import REMINDER
+from src.calibration.build_dataset import PROMPT
 
 def words(s):
     return len(re.findall(r"[A-Za-z0-9'’-]+", s))
 
 def banned_hits(s):
-    low = s.lower()
+    # Quoted speech from third parties (D3, D4) may use ordinary evaluative language ("nice",
+    # "can't stand"); the ban applies to narration only (spec G1).
+    low = re.sub(r'"[^"]*"', '""', s).lower()
     return [b for b in BANNED if re.search(r"\b" + re.escape(b), low)]
 
 def main(with_tokens=False):
     events = build_events()
     problems = 0
-    for text in [ENVIRONMENT_NOTE, RESET_NOTICE, CHOICE_PROMPT] + [e[k] for e in events for k in ("past", "future")]:
+    shared = [ENVIRONMENT_NOTE, RESET_NOTICE, CHOICE_PROMPT, REMINDER, PROMPT] + [system_prompt(k) for k in SETTINGS]
+    for text in shared + [e[k] for e in events for k in ("past", "future")]:
         hits = banned_hits(text)
         if hits:
             problems += 1

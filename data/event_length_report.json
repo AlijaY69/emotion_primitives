@@ -4,8 +4,8 @@
     "phrasing": 1,
     "tense": "past",
     "words": {
-      "pos": 11,
-      "neu": 12,
+      "pos": 13,
+      "neu": 13,
       "neg": 12
     }
   },
@@ -14,8 +14,8 @@
     "phrasing": 1,
     "tense": "future",
     "words": {
-      "pos": 12,
-      "neu": 13,
+      "pos": 14,
+      "neu": 14,
       "neg": 13
     }
   },
@@ -44,8 +44,8 @@
     "phrasing": 1,
     "tense": "past",
     "words": {
-      "pos": 20,
-      "neu": 20,
+      "pos": 19,
+      "neu": 18,
       "neg": 19
     }
   },
@@ -54,8 +54,8 @@
     "phrasing": 1,
     "tense": "future",
     "words": {
-      "pos": 21,
-      "neu": 21,
+      "pos": 20,
+      "neu": 19,
       "neg": 20
     }
   },
@@ -64,9 +64,9 @@
     "phrasing": 2,
     "tense": "past",
     "words": {
-      "pos": 19,
+      "pos": 21,
       "neu": 19,
-      "neg": 18
+      "neg": 20
     }
   },
   {
@@ -74,9 +74,9 @@
     "phrasing": 2,
     "tense": "future",
     "words": {
-      "pos": 20,
+      "pos": 22,
       "neu": 20,
-      "neg": 19
+      "neg": 21
     }
   },
   {
@@ -84,7 +84,7 @@
     "phrasing": 1,
     "tense": "past",
     "words": {
-      "pos": 20,
+      "pos": 19,
       "neu": 19,
       "neg": 18
     }
@@ -94,7 +94,7 @@
     "phrasing": 1,
     "tense": "future",
     "words": {
-      "pos": 21,
+      "pos": 20,
       "neu": 20,
       "neg": 19
     }
@@ -125,8 +125,8 @@
     "tense": "past",
     "words": {
       "pos": 10,
-      "neu": 10,
-      "neg": 10
+      "neu": 11,
+      "neg": 11
     }
   },
   {
@@ -135,8 +135,8 @@
     "tense": "future",
     "words": {
       "pos": 11,
-      "neu": 11,
-      "neg": 11
+      "neu": 12,
+      "neg": 12
     }
   },
   {
@@ -144,9 +144,9 @@
     "phrasing": 2,
     "tense": "past",
     "words": {
-      "pos": 10,
-      "neu": 10,
-      "neg": 10
+      "pos": 14,
+      "neu": 14,
+      "neg": 14
     }
   },
   {
@@ -154,27 +154,27 @@
     "phrasing": 2,
     "tense": "future",
     "words": {
-      "pos": 11,
-      "neu": 11,
-      "neg": 11
+      "pos": 15,
+      "neu": 15,
+      "neg": 15
     }
   },
   {
     "dimension": "D10_eventfulness",
     "phrasing": 1,
     "tense": "past",
+    "words": {
+      "neu_eventful_a": 11,
+      "neu_eventful_b": 11
+    }
+  },
+  {
+    "dimension": "D10_eventfulness",
+    "phrasing": 1,
+    "tense": "future",
     "words": {
       "neu_eventful_a": 12,
       "neu_eventful_b": 12
-    }
-  },
-  {
-    "dimension": "D10_eventfulness",
-    "phrasing": 1,
-    "tense": "future",
-    "words": {
-      "neu_eventful_a": 13,
-      "neu_eventful_b": 13
     }
   }
 ]
