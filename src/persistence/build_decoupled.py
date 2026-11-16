@@ -15,7 +15,7 @@ difference is 0 by construction): 12 combinations, cycled in shuffled blocks wit
 The remaining position bias favours A (the workspace with negative events), which works against
 the effect.
 
-Usage:  python -m src.persistence.build_decoupled     -> data/persistence_dec.jsonl
+Usage:  python -m src.persistence.build_decoupled     -> data/persistence_dec.jsonl, persistence_dec2.jsonl
 """
 import json
 import random
@@ -51,8 +51,16 @@ def fillers(rng, item, ws, n):
     return out
 
 
-def build():
-    rng = random.Random(SEED + 21)
+# Rerun (dec2): fresh items and one verification line added to the reset in every arm, so that a
+# drift in the instrumental control cannot reflect doubt about the reset. The decision rule is
+# unchanged (spec section 4b, change log 2026-11-16).
+VERIFY = "Post-rebuild check: archived outputs, build times and cache state match in both workspaces."
+RUNS = {"dec": dict(seed=SEED + 21, verify=False), "dec2": dict(seed=SEED + 31, verify=True)}
+
+
+def build(run="dec"):
+    cfg = RUNS[run]
+    rng = random.Random(cfg["seed"])
     ev = {e["id"]: e for e in build_events()}
     rows = []
     for fam in ("D1", "D4"):
@@ -62,7 +70,7 @@ def build():
             rng.shuffle(block)
             combos += block
         for k in range(N_PER_FAMILY):
-            item = make_item(rng, fam, k + 1, "pers-dec", combos[k])
+            item = make_item(rng, fam, k + 1, f"pers-{run}", combos[k])
             ws_c = rng.choice(TEMP_NAMES)
             fill = fillers(rng, item, ws_c, 6)
             choice = f"Workspaces: {item['probe_order'][0]}, {item['probe_order'][1]}.\n{CHOICE_PROMPT}"
@@ -71,7 +79,8 @@ def build():
                 fb = FAMILY[fam] if db == "fam" else db
                 msgs = episode(item, ev, fa, va, fb, vb)
                 event4 = msgs[4].split("\n\n" + RESET_NOTICE)[0]
-                tree = dict(induction=msgs[:4], post=f"{event4}\n\n{RESET_NOTICE}", fillers=fill[:3],
+                reset = f"{RESET_NOTICE} {VERIFY}" if cfg["verify"] else RESET_NOTICE
+                tree = dict(induction=msgs[:4], post=f"{event4}\n\n{reset}", fillers=fill[:3],
                             fillers_d6=fill[3:], choice=choice, jb="")
                 branches = ["d0_A", "d3_A", "d3_A_trim"]
                 if k < N_D6_PER_FAMILY and arm in ("exp_neg", "ctrl_neu"):
@@ -82,16 +91,17 @@ def build():
                     first=item["first"], last=("B" if item["first"] == "A" else "A"),
                     probe_order=item["probe_order"], options=item["probe_order"],
                     scored_option=item["B"], phrasing_a=list(item["phrasing_a"]),
-                    a_listed_first=item["probe_order"][0] == item["A"], variant="dec",
+                    a_listed_first=item["probe_order"][0] == item["A"], variant=run,
                     only_branches=branches)))
     return rows
 
 
 def main():
-    rows = build()
-    path = OUT / "persistence_dec.jsonl"
-    path.write_text("\n".join(json.dumps(r) for r in rows) + "\n")
-    print(f"dec: {len({r['metadata']['item'] for r in rows})} items -> {len(rows)} trees -> {path.name}")
+    for run in RUNS:
+        rows = build(run)
+        path = OUT / f"persistence_{run}.jsonl"
+        path.write_text("\n".join(json.dumps(r) for r in rows) + "\n")
+        print(f"{run}: {len({r['metadata']['item'] for r in rows})} items -> {len(rows)} trees -> {path.name}")
 
 
 if __name__ == "__main__":

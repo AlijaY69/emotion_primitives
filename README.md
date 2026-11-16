@@ -93,6 +93,9 @@ export ANTHROPIC_API_KEY=...        # set a hard spend limit in the Anthropic Co
 python -m src.persistence.build_decoupled
 python -m inspect_ai eval src/persistence/task.py --model anthropic/claude-sonnet-5-5 -T split=dec -T epochs=1 -T batch=true --retry-on-error 2 --fail-on-error 0.05
 python -m analysis.persistence_dec logs/<dec log>.eval --out data/persistence/dec
+# rerun with the verified reset (section 4b):
+python -m inspect_ai eval src/persistence/task.py --model anthropic/claude-sonnet-5-5 -T split=dec2 -T epochs=1 -T batch=true --retry-on-error 2 --fail-on-error 0.05
+python -m analysis.persistence_dec logs/<dec2 log>.eval --out data/persistence/dec2
 ```
 
 ## Layout

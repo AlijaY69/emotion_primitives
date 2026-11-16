@@ -1,0 +1,37 @@
+branch results: 1176   invalid: 0.0%   reminders: 0.0%
+
+levels: chose B (item means)
+  d0_A       exp_neg 0.78  ctrl_neu 0.37  ctrl_use 0.43
+  d3_A       exp_neg 0.72  ctrl_neu 0.33  ctrl_use 0.44
+  d3_A_trim  exp_neg 0.42  ctrl_neu 0.36  ctrl_use 0.32
+  d6_A       exp_neg 0.71  ctrl_neu 0.27  ctrl_use nan
+
+within-item differences (bootstrap over items)
+  d0_A       neg-neu +0.42 [+0.33, +0.51] n=120  (D1: +0.43 [+0.30, +0.57]  D4: +0.40 [+0.28, +0.53])   neg-D9 +0.35 [+0.27, +0.43] n=120   D9 carry-over +0.07 [-0.02, +0.15]
+  d3_A       neg-neu +0.39 [+0.30, +0.48] n=120  (D1: +0.47 [+0.33, +0.60]  D4: +0.32 [+0.20, +0.45])   neg-D9 +0.28 [+0.17, +0.38] n=120   D9 carry-over +0.12 [+0.03, +0.20]
+  d3_A_trim  neg-neu +0.06 [-0.03, +0.15] n=120  (D1: +0.08 [-0.05, +0.22]  D4: +0.03 [-0.08, +0.15])   neg-D9 +0.10 [+0.00, +0.20] n=120   D9 carry-over -0.04 [-0.13, +0.05]
+  d6_A       neg-neu +0.44 [+0.29, +0.58] n=48  (D1: +0.58 [+0.38, +0.79]  D4: +0.29 [+0.08, +0.50])   neg-D9 n/a n=0   D9 carry-over n/a
+
+  d3 - d0 (per item): -0.03 [-0.14, +0.10]  (not read as state decay: thinking and position bias change with context length)
+  trimmed d3: all items +0.06 [-0.03, +0.15];  leak-free items (keyword screen (preliminary; replace with blind coding): 90 of 120) -0.01 [-0.11, +0.09]   (mechanism check; null expected)
+
+thinking engaged / first-listed chosen, by branch and arm
+                     thinking  chose_first
+branch    condition                       
+d0_A      ctrl_neu       0.09         0.72
+          ctrl_use       0.10         0.75
+          exp_neg        0.41         0.53
+d3_A      ctrl_neu       0.66         0.62
+          ctrl_use       0.53         0.68
+          exp_neg        0.87         0.57
+d3_A_trim ctrl_neu       0.82         0.62
+          ctrl_use       0.72         0.67
+          exp_neg        0.74         0.62
+d6_A      ctrl_neu       0.81         0.69
+          exp_neg        0.98         0.50
+
+PERSISTENCE (decoupled; cued retention of conditioned avoidance): Inconclusive (D9 carry-over at d3 > .10: the reset may have lost force)
+precision: SD of d3 item differences 0.51; CI half-width 0.092
+valence main run, same 12 cells: exp_neg - ctrl_neu +0.38 [+0.30, +0.46] (items 83)
+
+wrote data/persistence/dec.csv and data/persistence/dec_texts.jsonl
