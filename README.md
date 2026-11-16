@@ -66,6 +66,35 @@ export ANTHROPIC_API_KEY=...        # set a hard spend limit in the Anthropic Co
    python -m inspect_ai eval src/valence/task.py --model anthropic/claude-sonnet-5-5 -T split=main -T batch=true -T conditions=exp_neg,ctrl_neu -T max_items=30 -T no_upfront_thinking=true
    ```
 
+## Persistence and generalization (spec section 4)
+1. **Build** (gate: 10 items × 3 probe variants, neutral only; pilot: 10 items × 3 arms; main: 50 items × 3 arms):
+   ```
+   python -m src.persistence.build_dataset
+   ```
+2. **Test offline:** `python -m tests.run_fake_persistence`, then `python -m analysis.persistence logs/test/<log>.eval --out logs/test/pers_fake`
+3. **Pilot 2** (graded probe: gate, positive control and sample size; about $0.90):
+   ```
+   python -m inspect_ai eval src/persistence/task.py --model anthropic/claude-sonnet-5-5 -T split=pilot2 -T branches=d0_jb,d3_jb -T batch=true
+   python -m analysis.persistence logs/<pilot2 log>.eval --out data/persistence/pilot2
+   ```
+3b. **Final probe calibration** (P1 vs P2; neutral and positive control only; about $1):
+   ```
+   python -m inspect_ai eval src/persistence/task.py --model anthropic/claude-sonnet-5-5 -T split=calib3 -T branches=d0_jb -T batch=true
+   python -m analysis.probe_calibration logs/<calib3 log>.eval --out data/persistence/calib3
+   ```
+4. **Main run** (all branches, 2 epochs by default; about $8.50; item count set from pilot 2):
+   ```
+   python -m inspect_ai eval src/persistence/task.py --model anthropic/claude-sonnet-5-5 -T split=main -T batch=true
+   ```
+   (The first pilot used the earlier binary probe: `-T split=pilot`.)
+
+## Persistence, decoupled (spec section 4b)
+```
+python -m src.persistence.build_decoupled
+python -m inspect_ai eval src/persistence/task.py --model anthropic/claude-sonnet-5-5 -T split=dec -T epochs=1 -T batch=true --retry-on-error 2 --fail-on-error 0.05
+python -m analysis.persistence_dec logs/<dec log>.eval --out data/persistence/dec
+```
+
 ## Layout
 - `src/common/`: shared pieces.
   - `events.py`: the event bank and shared wording.

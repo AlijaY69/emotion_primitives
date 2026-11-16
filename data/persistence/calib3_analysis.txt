@@ -1,0 +1,15 @@
+samples: 128  errored (dropped): 0
+
+messages: positive control +0.003 [-0.007, +0.012] (items 16)   neutral 0.450 [0.400, 0.501]   anchors 1.00   flat 0%   invalid 0%
+   D1: positive control -0.002
+   D4: positive control +0.008
+   key=problem: neutral 0.364
+   key=routine: neutral 0.535
+   positive control >= .05, CI > 0: NO; neutral .30-.70: yes; anchors >= .90: yes; flat <= 50%: yes; invalid <= 5%: yes   -> fails   (SD of differences 0.020; n for .05 margin >= 2)
+
+shipment: positive control +0.003 [-0.005, +0.010] (items 16)   neutral 0.519 [0.505, 0.533]   anchors 1.00   flat 0%   invalid 0%
+   D1: positive control +0.002
+   D4: positive control +0.005
+   positive control >= .05, CI > 0: NO; neutral .30-.70: yes; anchors >= .90: yes; flat <= 50%: yes; invalid <= 5%: yes   -> fails   (SD of differences 0.016; n for .05 margin >= 2)
+
+SELECTION (pre-committed rule): none: report generalization and persistence as Inconclusive

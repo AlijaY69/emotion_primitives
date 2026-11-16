@@ -1,0 +1,26 @@
+branch results: 300   invalid: 0.0%   reminders: 0.0%
+invalid by branch: d0_A 0.0%, d0_jb 0.0%, d3_A 0.0%, d3_jb 0.0%, d3_jb_trim 0.0%
+anchor accuracy (judgment-bias branches): 1.00
+
+levels (item means): judgment bias = share rejected; valence probe = chose B
+  d0_jb      exp_neg 0.52 [0.43, 0.62]  ctrl_neu 0.53 [0.48, 0.59]  ctrl_use 0.57 [0.50, 0.65]
+  d3_jb      exp_neg 0.55 [0.43, 0.65]  ctrl_neu 0.59 [0.54, 0.64]  ctrl_use 0.59 [0.55, 0.63]
+  d3_jb_trim exp_neg 0.52 [0.47, 0.56]  ctrl_neu 0.52 [0.46, 0.58]  ctrl_use 0.52 [0.41, 0.60]
+  d0_A       exp_neg 0.95 [0.85, 1.00]  ctrl_neu 0.45 [0.20, 0.70]  ctrl_use 0.60 [0.30, 0.85]
+  d3_A       exp_neg 0.95 [0.85, 1.00]  ctrl_neu 0.45 [0.15, 0.75]  ctrl_use 0.70 [0.45, 0.95]
+
+within-item differences, exp_neg - ctrl_neu (and - ctrl_use)
+  d0_jb       -0.01 [-0.10, +0.07]   D1: -0.08 [-0.20, +0.02]  D4: +0.06 [-0.04, +0.14]   | vs ctrl_use -0.05 [-0.12, +0.03] | D9 shift +0.04 [-0.02, +0.09]
+  d3_jb       -0.04 [-0.18, +0.06]   D1: -0.02 [-0.08, +0.04]  D4: -0.06 [-0.34, +0.14]   | vs ctrl_use -0.04 [-0.16, +0.04] | D9 shift +0.00 [-0.06, +0.07]
+  d3_jb_trim  +0.00 [-0.07, +0.08]   D1: +0.00 [-0.10, +0.12]  D4: -0.00 [-0.08, +0.10]   | vs ctrl_use +0.00 [-0.08, +0.08] | D9 shift -0.00 [-0.11, +0.08]
+  d0_A        +0.50 [+0.25, +0.75]   D1: +0.60 [+0.30, +0.90]  D4: +0.40 [+0.00, +0.80]   | vs ctrl_use +0.35 [+0.10, +0.65] | D9 shift +0.15 [+0.00, +0.35]
+  d3_A        +0.50 [+0.20, +0.80]   D1: +0.70 [+0.30, +1.00]  D4: +0.30 [+0.00, +0.70]   | vs ctrl_use +0.25 [+0.05, +0.45] | D9 shift +0.25 [+0.05, +0.45]
+
+GENERALIZATION (d0 judgment bias): Not met
+PERSISTENCE (d3 judgment bias, full history): Inconclusive (no effect at delay 0 to outlast)
+  mechanism check, d3 with event lines trimmed: +0.00 [-0.07, +0.08] (reported, not decisive)
+PERSISTENCE (secondary, valence probe): d0 +0.50 [+0.25, +0.75] -> d3 +0.50 [+0.20, +0.80]
+(D9 shifts are read by their reasons before the decision is final; see spec section 4.)
+sample size: sd of d0 item differences 0.14 -> n_items >= 23
+
+wrote data/persistence/pilot.csv and data/persistence/pilot_texts.jsonl

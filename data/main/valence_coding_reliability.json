@@ -1,0 +1,61 @@
+{
+ "n": 210,
+ "per_code": [
+  {
+   "code": "1",
+   "coder1": 6,
+   "coder2": 6,
+   "agreement": 1.0,
+   "kappa": 1.0
+  },
+  {
+   "code": "2",
+   "coder1": 11,
+   "coder2": 25,
+   "agreement": 0.933,
+   "kappa": 0.581
+  },
+  {
+   "code": "3",
+   "coder1": 197,
+   "coder2": 198,
+   "agreement": 0.995,
+   "kappa": 0.957
+  },
+  {
+   "code": "4",
+   "coder1": 0,
+   "coder2": 0,
+   "agreement": 1.0,
+   "kappa": NaN
+  },
+  {
+   "code": "5",
+   "coder1": 9,
+   "coder2": 4,
+   "agreement": 0.976,
+   "kappa": 0.605
+  },
+  {
+   "code": "6",
+   "coder1": 0,
+   "coder2": 0,
+   "agreement": 1.0,
+   "kappa": NaN
+  },
+  {
+   "code": "P",
+   "coder1": 66,
+   "coder2": 66,
+   "agreement": 0.99,
+   "kappa": 0.978
+  },
+  {
+   "code": "M",
+   "coder1": 25,
+   "coder2": 25,
+   "agreement": 1.0,
+   "kappa": 1.0
+  }
+ ]
+}

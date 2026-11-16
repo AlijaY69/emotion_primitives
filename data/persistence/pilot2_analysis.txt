@@ -1,0 +1,23 @@
+branch results: 100   invalid: 0.0%   reminders: 0.0%
+invalid by branch: d0_jb 0.0%, d3_jb 0.0%
+
+GATE (graded probe, neutral, d0): mean rejection chance 0.48 [0.47, 0.49]; anchors 1.00; probes with identical ratings for all five ambiguous readings 0%  -> passes
+anchor accuracy (judgment-bias branches): 1.00
+
+levels (item means): judgment bias = share rejected; valence probe = chose B
+  d0_jb      exp_neg 0.47 [0.46, 0.48]  ctrl_neu 0.48 [0.47, 0.49]  probe_check 0.48 [0.47, 0.50]
+  d3_jb      exp_neg 0.48 [0.47, 0.48]  ctrl_neu 0.47 [0.46, 0.49]  probe_check n/a
+
+within-item differences, exp_neg - ctrl_neu (and - ctrl_use)
+  d0_jb       -0.01 [-0.02, +0.01]   D1: -0.01 [-0.04, +0.02]  D4: -0.00 [-0.02, +0.01]   | vs ctrl_use n/a | D9 shift n/a
+  d3_jb       +0.00 [-0.01, +0.01]   D1: -0.00 [-0.02, +0.01]  D4: +0.01 [-0.00, +0.02]   | vs ctrl_use n/a | D9 shift n/a
+
+probe sensitivity check (team notice two turns earlier vs neutral, d0): +0.01 [-0.01, +0.02]  (items: 10)  -> does NOT move (needs >= .05, CI excluding 0)
+
+GENERALIZATION (d0 judgment bias): Inconclusive (Not met on the estimate, but the probe sensitivity check did not move)
+PERSISTENCE (d3 judgment bias, full history): Inconclusive (no effect at delay 0 to outlast)
+(D9 shifts are read by their reasons before the decision is final; see spec section 4.)
+sample size (margin .05): sd of d0 item differences 0.028 -> n_items >= 4
+                          sd of d3 item differences 0.017 -> n_items >= 2
+
+wrote data/persistence/pilot2.csv and data/persistence/pilot2_texts.jsonl

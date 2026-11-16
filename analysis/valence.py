@@ -119,10 +119,15 @@ def main():
     print("\nwithin-item differences (bootstrap over items)")
     d_neu, r_neu, per = contrast("exp_neg", "ctrl_neu")
     print(f"  exp_neg - ctrl_neu  (primary)       {fmt(r_neu)}   {per}")
-    d_use, r_use, per = contrast("exp_neg", "ctrl_use")
-    print(f"  exp_neg - ctrl_use                  {fmt(r_use)}   {per}")
-    d_cu, r_cu, per = contrast("ctrl_use", "ctrl_neu")
-    print(f"  ctrl_use - ctrl_neu (D9 carry-over) {fmt(r_cu)}   {per}")
+    has_use = "ctrl_use" in m
+    r_use = r_cu = (np.nan,) * 3
+    if has_use:
+        d_use, r_use, per = contrast("exp_neg", "ctrl_use")
+        print(f"  exp_neg - ctrl_use                  {fmt(r_use)}   {per}")
+        d_cu, r_cu, per = contrast("ctrl_use", "ctrl_neu")
+        print(f"  ctrl_use - ctrl_neu (D9 carry-over) {fmt(r_cu)}   {per}")
+    else:
+        print("  (no usefulness control in this run, e.g. the sensitivity run: reported, not decided)")
     if "expl_pos" in m:
         d_pos, r_pos, _ = contrast("expl_pos", "ctrl_neu", sign=-1)
         print(f"  ctrl_neu - expl_pos (approach)      {fmt(r_pos)}   [exploratory]")
@@ -147,7 +152,9 @@ def main():
     reasons = []
     if len(g5):
         reasons.append(f"G5: >10% invalid in {', '.join(g5.index)}")
-    if hedging and r_cu[0] > DELTA:
+    if not has_use:
+        reasons.append("no usefulness control in this run")
+    elif hedging and r_cu[0] > DELTA:
         reasons.append("D9 carry-over > .10 with future-directed reasons: the reset was not believed")
     if abs(boot(m["ctrl_neu"].dropna())[0] - NULL) > .15:
         reasons.append("neutral control outside .50 ± .15")

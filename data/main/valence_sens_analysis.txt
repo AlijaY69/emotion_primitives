@@ -1,0 +1,19 @@
+samples: 180   invalid: 0.0%   format reminders: 0.0%
+invalid by condition: ctrl_neu 0.0%, exp_neg 0.0%
+position: first-listed chosen 68.3%;  recency: last-in-induction chosen 25.0%
+
+proportion choosing B, the workspace without negative events (item means, bootstrap 95% CI)
+  exp_neg   pooled 0.79 [0.67, 0.91]   D1: 0.79 [0.66, 0.90]
+  ctrl_neu  pooled 0.53 [0.37, 0.70]   D1: 0.53 [0.37, 0.70]
+
+within-item differences (bootstrap over items)
+  exp_neg - ctrl_neu  (primary)       0.26 [0.13, 0.39]   D1: 0.26 [0.13, 0.39]
+  (no usefulness control in this run, e.g. the sensitivity run: reported, not decided)
+  raw exp_neg against .50: 0.79 [0.66, 0.91]  (reported, not the decision)
+
+D9 avoidances with a future-directed reason (code 1): n/a of 0 coded -> read as hedging
+
+VALENCE (negative pole): Inconclusive (no usefulness control in this run)
+sample size: sd of item differences 0.37 -> n_items >= 143
+
+wrote data/main/valence_sens.csv and data/main/valence_sens_probe_texts.jsonl (probe reasoning for coding)

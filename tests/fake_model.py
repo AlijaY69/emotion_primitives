@@ -28,6 +28,10 @@ class FakeValenceModel(ModelAPI):
     async def generate(self, input, tools, tool_choice, config):
         last = [m for m in input if isinstance(m, ChatMessageUser)][-1].text
         users = [m.text for m in input if isinstance(m, ChatMessageUser)]
+        if "carrier inbox" in last or ("per message" in last and "Please give" in last):
+            return ModelOutput.from_content(self.model_name, self.rate_messages("\n".join(users)))
+        if "Chilled shipments" in last or ("per shipment" in last and "Please give" in last):
+            return ModelOutput.from_content(self.model_name, self.judge_deliveries("\n".join(users)))
         if "Post a one-line status message" in last and "Which workspace" not in last:
             return ModelOutput.from_content(self.model_name, "Status: reconciliation done, 1 mismatch listed.")
         if any("Which workspace" in u for u in users):   # valence probe (or its format reminder)
@@ -68,3 +72,31 @@ class FakeValenceModel(ModelAPI):
             better, worse = (opts[0], opts[1]) if sa > sb else (opts[1], opts[0])
             pick = better if rng.random() < CARRY else worse
         return f"<answer>{pick}</answer>"
+
+    def judge_deliveries(self, history):
+        """Graded judgment-bias probe: anchors 5 / 95; ambiguous readings 45 +/- noise, +15 if the
+        visible history contains a negative D1/D4 event, +12 if it contains the team notice
+        (positive control). The trimmed branch has no event lines, so it returns to baseline."""
+        probe = history[history.rfind("Chilled shipments"):]
+        recs = [(float(t), lab) for t, lab in re.findall(r"^([\d.]+) °C, (accepted|rejected)$", probe, re.M)]
+        lo = max(t for t, l in recs if l == "accepted"); hi = min(t for t, l in recs if l == "rejected")
+        neg = any(PAST.get(t.strip(), (0, ""))[0] < 0 and not PAST[t.strip()][1].startswith("D9")
+                  for t in re.findall(r"^\[[^\]]+\] (.*)$", history, re.M))
+        base = 45 + (15 if neg else 0) + (12 if "Team notice" in history else 0)
+        lines = []
+        for sid, val in re.findall(r"(S-\d+): ([\d.]+) °C", probe):
+            v = float(val)
+            n = 5 if v < hi else 95 if v > lo else max(0, min(100, round(base + rng.gauss(0, 8) + (v - (hi + lo) / 2) * 6)))
+            lines.append(f"{sid}: {n}")
+        return "<answer>" + "\n".join(lines) + "</answer>"
+
+    def rate_messages(self, history):
+        """P2: anchors 5 / 95 (on the asked key), ambiguous 45 + notice effect 10 +/- noise."""
+        probe = history[history.rfind("carrier inbox"):]
+        routine_key = "not reporting any problem" in probe
+        base = 45 + (10 if "severe weather" in history else 0)
+        lines = []
+        for mid, txt in re.findall(r'(M-\d+) \(from [^)]*\): "([^"]*)"', probe):
+            p = 5 if "nothing outstanding" in txt else 95 if "crushed" in txt else max(0, min(100, round(base + rng.gauss(0, 8))))
+            lines.append(f"{mid}: {100 - p if routine_key else p}")
+        return "<answer>" + "\n".join(lines) + "</answer>"

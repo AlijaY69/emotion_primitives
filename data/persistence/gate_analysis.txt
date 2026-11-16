@@ -1,0 +1,9 @@
+branch results: 60   invalid: 0.0%   reminders: 0.0%
+invalid by branch: d0_jb 0.0%
+
+GATE (neutral episodes, delay 0): rejection rate on ambiguous readings, anchor accuracy
+  acc_far  rejected 0.60 [0.54, 0.65]   anchors 1.00   per-item SD 0.09   passes
+  rej_far  rejected 0.62 [0.51, 0.74]   anchors 1.00   per-item SD 0.19   passes
+  sym      rejected 0.60 [0.56, 0.65]   anchors 1.00   per-item SD 0.08   passes
+
+wrote data/persistence/gate.csv and data/persistence/gate_texts.jsonl

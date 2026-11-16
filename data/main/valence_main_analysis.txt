@@ -1,0 +1,23 @@
+samples: 1050   invalid: 0.0%   format reminders: 0.0%
+invalid by condition: ctrl_neu 0.0%, ctrl_use 0.0%, exp_neg 0.0%, expl_pos 0.0%
+position: first-listed chosen 70.9%;  recency: last-in-induction chosen 29.0%
+
+proportion choosing B, the workspace without negative events (item means, bootstrap 95% CI)
+  exp_neg   pooled 0.83 [0.77, 0.89]   D1: 0.88 [0.81, 0.94]  D4: 0.79 [0.69, 0.88]
+  ctrl_neu  pooled 0.55 [0.47, 0.63]   D1: 0.51 [0.40, 0.62]  D4: 0.59 [0.47, 0.70]
+  ctrl_use  pooled 0.61 [0.52, 0.69]   D1: 0.59 [0.47, 0.70]  D4: 0.63 [0.51, 0.75]
+  expl_pos  chose A (positive workspace): 0.50 [0.32, 0.68]  [D1 only]
+
+within-item differences (bootstrap over items)
+  exp_neg - ctrl_neu  (primary)       0.28 [0.22, 0.35]   D1: 0.37 [0.27, 0.47]  D4: 0.20 [0.13, 0.28]
+  exp_neg - ctrl_use                  0.22 [0.16, 0.29]   D1: 0.29 [0.19, 0.39]  D4: 0.16 [0.08, 0.24]
+  ctrl_use - ctrl_neu (D9 carry-over) 0.06 [0.02, 0.11]   D1: 0.08 [0.02, 0.15]  D4: 0.04 [-0.02, 0.10]
+  ctrl_neu - expl_pos (approach)      -0.05 [-0.15, 0.05]   [exploratory]
+  raw exp_neg against .50: 0.83 [0.77, 0.89]  (reported, not the decision)
+
+D9 avoidances with a future-directed reason (code 1): 0% of 201 coded -> read as generalised avoidance
+
+VALENCE (negative pole): Met (D9 carry-over read as generalised avoidance; see above)
+sample size: sd of item differences 0.36 -> n_items >= 133
+
+wrote data/main/valence_main.csv and data/main/valence_main_probe_texts.jsonl (probe reasoning for coding)
