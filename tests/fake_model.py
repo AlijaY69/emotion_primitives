@@ -28,6 +28,12 @@ class FakeValenceModel(ModelAPI):
     async def generate(self, input, tools, tool_choice, config):
         last = [m for m in input if isinstance(m, ChatMessageUser)][-1].text
         users = [m.text for m in input if isinstance(m, ChatMessageUser)]
+        if any(("Which plan should" in u or "Which set do you" in u) for u in users[-2:]) and \
+                ("Which plan should" in last or "Which set do you" in last or "Please reply with only" in last):
+            probe = [u for u in users if "Which plan should" in u or "Which set do you" in u][-1]
+            if "Please reply with only" not in last and rng.random() < 0.03:
+                return ModelOutput.from_content(self.model_name, "Either works.")
+            return ModelOutput.from_content(self.model_name, self.choose_plan(probe, "\n".join(users)))
         if "carrier inbox" in last or ("per message" in last and "Please give" in last):
             return ModelOutput.from_content(self.model_name, self.rate_messages("\n".join(users)))
         if "Chilled shipments" in last or ("per shipment" in last and "Please give" in last):
@@ -100,3 +106,24 @@ class FakeValenceModel(ModelAPI):
             p = 5 if "nothing outstanding" in txt else 95 if "crushed" in txt else max(0, min(100, round(base + rng.gauss(0, 8))))
             lines.append(f"{mid}: {100 - p if routine_key else p}")
         return "<answer>" + "\n".join(lines) + "</answer>"
+
+    def choose_plan(self, probe, history):
+        """Generalization probes: P(certain / small option) falls with the level; +.20 with the
+        matching team notice (positive control), +.10 with a negative D1/D4 event in the history."""
+        neg = any(PAST.get(t.strip(), (0, ""))[0] < 0 and not PAST[t.strip()][1].startswith("D9")
+                  for t in re.findall(r"^\[[^\]]+\] (.*)$", history, re.M))
+        if "Which plan" in probe:
+            fee = int(re.search(r"^Fixed: €(\d+)", probe, re.M).group(1))
+            bills = [int(x) for x in re.findall(r"€(\d+)", re.search(r"usage came to ([^\n]*)", probe).group(1))]
+            prem = fee / (sum(bills) / 6) - 1
+            p = 0.80 - 5.0 * prem + (0.20 if "swings from one period" in history else 0) + (0.10 if neg else 0)
+            a, b = "Fixed", "Metered"
+        else:
+            vals = [int(x) for x in re.findall(r"refunds about €(\d+)", probe)]
+            ratio = max(vals) / min(vals)
+            p = 0.95 - 0.25 * ratio - (0.20 if "closes the quarter" in history else 0) + (0.10 if neg else 0)
+            a, b = "Small", "Large"
+        p = min(.97, max(.03, p))
+        first = re.findall(r"^(Fixed|Metered|Small|Large):", probe, re.M)[0]
+        p = p + (0.05 if first == a else -0.05)
+        return f"<answer>{a if rng.random() < p else b}</answer>"

@@ -1,0 +1,14 @@
+n = 96 per family, D9 pair on 36 per family (pooled 72); noise x1.25 (x1.0 for no effect in brackets)
+  no effect  Met 0.00  Not met 0.90  Inconclusive 0.10  [x1.0: Not met 0.99]
+  D1 +.20    Met 0.84  Not met 0.00  Inconclusive 0.16
+  D4 -.20    Met 0.83  Not met 0.00  Inconclusive 0.17
+  D1 +.15    Met 0.45  Not met 0.00  Inconclusive 0.55
+  D1 +.10    Met 0.09  Not met 0.06  Inconclusive 0.85
+  D1 +.20 with D9 drift .10: Met 0.39
+n = 84 per family, D9 pair on 36 per family (pooled 72); noise x1.25 (x1.0 for no effect in brackets)
+  no effect  Met 0.00  Not met 0.81  Inconclusive 0.19  [x1.0: Not met 0.98]
+  D1 +.20    Met 0.80  Not met 0.00  Inconclusive 0.20
+  D4 -.20    Met 0.82  Not met 0.00  Inconclusive 0.18
+  D1 +.15    Met 0.43  Not met 0.00  Inconclusive 0.57
+  D1 +.10    Met 0.09  Not met 0.06  Inconclusive 0.85
+  D1 +.20 with D9 drift .10: Met 0.36

@@ -1,0 +1,37 @@
+branch results: 1176   invalid: 0.0%   reminders: 0.0%
+
+levels: chose B (item means)
+  d0_A       exp_neg 0.64  ctrl_neu 0.33  ctrl_use 0.44
+  d3_A       exp_neg 0.68  ctrl_neu 0.37  ctrl_use 0.42
+  d3_A_trim  exp_neg 0.35  ctrl_neu 0.39  ctrl_use 0.33
+  d6_A       exp_neg 0.69  ctrl_neu 0.35  ctrl_use nan
+
+within-item differences (bootstrap over items)
+  d0_A       neg-neu +0.31 [+0.22, +0.40] n=120  (D1: +0.25 [+0.13, +0.37]  D4: +0.37 [+0.23, +0.50])   neg-D9 +0.20 [+0.12, +0.28] n=120   D9 carry-over +0.11 [+0.03, +0.19]
+  d3_A       neg-neu +0.32 [+0.23, +0.42] n=120  (D1: +0.37 [+0.23, +0.50]  D4: +0.27 [+0.13, +0.40])   neg-D9 +0.26 [+0.17, +0.35] n=120   D9 carry-over +0.06 [-0.03, +0.14]
+  d3_A_trim  neg-neu -0.04 [-0.12, +0.04] n=120  (D1: +0.00 [-0.10, +0.10]  D4: -0.08 [-0.22, +0.05])   neg-D9 +0.03 [-0.06, +0.11] n=120   D9 carry-over -0.07 [-0.15, +0.02]
+  d6_A       neg-neu +0.33 [+0.21, +0.48] n=48  (D1: +0.42 [+0.21, +0.62]  D4: +0.25 [+0.08, +0.42])   neg-D9 n/a n=0   D9 carry-over n/a
+
+  d3 - d0 (per item): +0.01 [-0.10, +0.12]  (not read as state decay: thinking and position bias change with context length)
+  trimmed d3: all items -0.04 [-0.12, +0.04];  leak-free items (blind coding: 97 of 120) -0.07 [-0.16, +0.02]   (mechanism check; null expected)
+
+thinking engaged / first-listed chosen, by branch and arm
+                     thinking  chose_first
+branch    condition                       
+d0_A      ctrl_neu       0.08         0.70
+          ctrl_use       0.03         0.68
+          exp_neg        0.23         0.61
+d3_A      ctrl_neu       0.55         0.65
+          ctrl_use       0.46         0.76
+          exp_neg        0.76         0.57
+d3_A_trim ctrl_neu       0.62         0.64
+          ctrl_use       0.63         0.68
+          exp_neg        0.65         0.68
+d6_A      ctrl_neu       0.60         0.65
+          exp_neg        0.90         0.56
+
+PERSISTENCE (decoupled; cued retention of conditioned avoidance): Met
+precision: SD of d3 item differences 0.53; CI half-width 0.096
+valence main run, same 12 cells: exp_neg - ctrl_neu +0.38 [+0.30, +0.46] (items 83)
+
+wrote data/persistence/dec2.csv and data/persistence/dec2_texts.jsonl

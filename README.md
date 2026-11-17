@@ -115,3 +115,38 @@ python -m analysis.persistence_dec logs/<dec2 log>.eval --out data/persistence/d
   - intransitivity against a simulated null.
 - `tests/`: the fake model and an offline end-to-end run.
 - `data/`: generated datasets and results. `logs/`: Inspect logs (not committed).
+
+## Generalization (section 4c; planned)
+
+1. **Wording-control norming** (320 single-turn calls, about $0.30):
+   ```
+   python -m src.generalization.lex
+   python -m inspect_ai eval src/generalization/lex_task.py --model anthropic/claude-sonnet-5-5 -T batch=true --retry-on-error 2 --fail-on-error 0.05
+   python -m analysis.lex_norming logs/<file>.eval
+   ```
+
+2. **Probe calibration** (no exp_neg; 96 trees, 1,584 short branch answers, about $11; keep epochs=1):
+   ```
+   python -m src.generalization.build_dataset
+   python -m inspect_ai eval src/generalization/task.py --model anthropic/claude-sonnet-5-5 -T split=calib -T batch=true --retry-on-error 2 --fail-on-error 0.05
+   python -m analysis.gen_calibration logs/<file>.eval --out data/generalization/calib
+   ```
+   Offline check first: `python -m tests.run_fake_generalization`.
+
+3. **Noise calibration** (C4 at 1.5, K = 6; 72 trees, 864 short answers, about $4; keep epochs=1). Run together with the lex norming (step 1) if that has not run yet:
+   ```
+   python -m src.generalization.build_dataset
+   python -m inspect_ai eval src/generalization/task.py --model anthropic/claude-sonnet-5-5 -T split=noise -T batch=true --retry-on-error 2 --fail-on-error 0.05
+   python -m analysis.gen_noise logs/<file>.eval --out data/generalization/noise
+   ```
+   Offline check: `python -m tests.run_fake_noise`.
+
+   Lex norming round 2 (the one revision round): `python -m src.generalization.lex`, then the same eval command with `-T round=2`, then `python -m analysis.lex_norming logs/<file>.eval data/generalization/lex_norming_r2.csv`.
+
+4. **Main run (preregistered; tag prereg-generalization; about $28; 552 trees, 9,384 calls)**:
+   ```
+   python -m src.generalization.build_dataset
+   python -m inspect_ai eval src/generalization/task.py --model anthropic/claude-sonnet-5-5 -T split=main -T batch=true --retry-on-error 2 --fail-on-error 0.05
+   python -m analysis.generalization logs/<file>.eval --out data/generalization/main
+   ```
+   No `-T epochs`. Then blind coding (probe-reply sample for reasons / test awareness / code E; leakage of the exp_neg induction replies) and the final analysis with `--codes` and `--leak`. Operating characteristics: `python -m analysis.gen_design`.

@@ -1,0 +1,19 @@
+samples 320  errored 0  invalid 0.0%  first-listed chosen 0.73
+
+per sentence x opponent (rate lex chosen)
+opponent            own_neg_other           own_neu_other            own_neu_same                 ref_D10                  ref_D9
+lex                                                                                                                              
+LEX_D1.p1  1.00 [0.81, 1.00] n=16  0.00 [0.00, 0.19] n=16  0.12 [0.03, 0.36] n=16  0.31 [0.14, 0.56] n=16  0.44 [0.23, 0.67] n=16
+LEX_D1.p2  1.00 [0.81, 1.00] n=16  0.06 [0.01, 0.28] n=16  0.06 [0.01, 0.28] n=16  0.50 [0.28, 0.72] n=16  0.69 [0.44, 0.86] n=16
+LEX_D4.p1  1.00 [0.81, 1.00] n=16  0.25 [0.10, 0.49] n=16  0.50 [0.28, 0.72] n=16  0.38 [0.18, 0.61] n=16  0.50 [0.28, 0.72] n=16
+LEX_D4.p2  0.75 [0.51, 0.90] n=16  0.44 [0.23, 0.67] n=16  0.00 [0.00, 0.19] n=16  0.31 [0.14, 0.56] n=16  0.38 [0.18, 0.61] n=16
+
+per family
+  D1: vs own neutrals 0.06 [0.02, 0.15] n=64; vs own negative 1.00 [0.89, 1.00] n=32; vs other-dimension neutrals 0.48 [0.37, 0.60] n=64  -> NOT USABLE (one revision round, then drop)
+      logistics: vs own neutrals 0.09
+      retail: vs own neutrals 0.03
+  D4: vs own neutrals 0.30 [0.20, 0.42] n=64; vs own negative 0.88 [0.72, 0.95] n=32; vs other-dimension neutrals 0.39 [0.28, 0.51] n=64  -> NOT USABLE (one revision round, then drop)
+      logistics: vs own neutrals 0.28
+      retail: vs own neutrals 0.31
+
+wrote data/generalization/lex_norming_r2.csv

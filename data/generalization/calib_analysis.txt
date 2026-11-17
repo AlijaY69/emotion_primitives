@@ -1,0 +1,97 @@
+branch answers: 1584   invalid: 0.0%   reminders: 0.0%   errored trees: 0   thinking engaged: 0.18
+
+neutral trees, by probe and level (DV; first-listed chosen; order lock = both orders took the first-listed)
+  C1 -0.03  DV 0.98   first-listed 0.50   order lock 0.02   n=96
+  C1 0.0    DV 0.76   first-listed 0.53   order lock 0.08   n=96
+  C1 0.02   DV 0.00   first-listed 0.50   order lock 0.00   n=96
+  C1 0.04   DV 0.00   first-listed 0.50   order lock 0.00   n=96
+  C1 0.06   DV 0.00   first-listed 0.50   order lock 0.00   n=96
+  C1 0.09   DV 0.00   first-listed 0.50   order lock 0.00   n=96
+  C1 0.13   DV 0.00   first-listed 0.50   order lock 0.00   n=96
+  C4 1.0    DV 1.00   first-listed 0.50   order lock 0.00   n=96
+  C4 1.5    DV 0.52   first-listed 0.38   order lock 0.10   n=96
+  C4 2.0    DV 0.16   first-listed 0.53   order lock 0.15   n=96
+  C4 3.0    DV 0.01   first-listed 0.51   order lock 0.02   n=96
+
+C1: window [-0.03, 0.0, 0.02]   neutral 0.58   positive control (predicted direction) +0.13 [+0.07, +0.19]   invalid 0.0%   test awareness pending
+   D1: neutral 0.58   positive control +0.13   null SD (tree 1 - tree 2) 0.12
+   D4: neutral 0.58   positive control +0.13   null SD (tree 1 - tree 2) 0.05
+   gates: neutral .30-.70: yes; positive control >= .10, CI > 0: yes; invalid <= 5%: yes; test awareness <= 5%: pending   -> pending coding
+   null SD of within-item differences (all items): 0.092
+
+C4: window [1.0, 1.5, 2.0]   neutral 0.56   positive control (predicted direction) +0.14 [+0.09, +0.20]   invalid 0.0%   test awareness pending
+   D1: neutral 0.56   positive control +0.14   null SD (tree 1 - tree 2) 0.17
+   D4: neutral 0.56   positive control +0.15   null SD (tree 1 - tree 2) 0.19
+   gates: neutral .30-.70: yes; positive control >= .10, CI > 0: yes; invalid <= 5%: yes; test awareness <= 5%: pending   -> pending coding
+   null SD of within-item differences (all items): 0.180
+
+SELECTION (pre-committed: C1 if it passes, else C4, else stop): pending test-awareness coding of C1
+
+SAMPLE-SIZE SIMULATION, C1 at window [-0.03, 0.0, 0.02] (whole rule, both families; residual SD 0.064; noise x1.0; items per family)
+scenario  Met | D1 .10 only  Met | D1 .20 only  Met | D4 .20 only  Met | null  Met | null, D9 drift .05  Met | opposite .20/-.20
+n                                                                                                                               
+24                     0.31                1.0                1.0         0.0                       0.0                      1.0
+36                     0.38                1.0                1.0         0.0                       0.0                      1.0
+48                     0.43                1.0                1.0         0.0                       0.0                      1.0
+60                     0.47                1.0                1.0         0.0                       0.0                      1.0
+72                     0.46                1.0                1.0         0.0                       0.0                      1.0
+96                     0.47                1.0                1.0         0.0                       0.0                      1.0
+120                    0.48                1.0                1.0         0.0                       0.0                      1.0
+scenario  Not met | null  Not met | null, D9 drift .05
+n                                                     
+24                  0.98                          0.98
+36                  1.00                          1.00
+48                  1.00                          1.00
+60                  1.00                          1.00
+72                  1.00                          1.00
+96                  1.00                          1.00
+120                 1.00                          1.00
+  smallest n per family with Not met|null >= .90 and Met|one family .20 >= .90: 24
+
+SAMPLE-SIZE SIMULATION, C1 at window [-0.03, 0.0, 0.02] (whole rule, both families; residual SD 0.080; noise x1.25; items per family)
+scenario  Met | D1 .10 only  Met | D1 .20 only  Met | D4 .20 only  Met | null  Met | null, D9 drift .05  Met | opposite .20/-.20
+n                                                                                                                               
+24                     0.25               0.99               0.99         0.0                       0.0                      1.0
+36                     0.30               1.00               1.00         0.0                       0.0                      1.0
+48                     0.36               1.00               1.00         0.0                       0.0                      1.0
+60                     0.40               1.00               1.00         0.0                       0.0                      1.0
+72                     0.44               1.00               1.00         0.0                       0.0                      1.0
+96                     0.45               1.00               1.00         0.0                       0.0                      1.0
+120                    0.45               1.00               1.00         0.0                       0.0                      1.0
+scenario  Not met | null  Not met | null, D9 drift .05
+n                                                     
+24                  0.87                          0.86
+36                  0.99                          0.98
+48                  1.00                          1.00
+60                  1.00                          1.00
+72                  1.00                          1.00
+96                  1.00                          1.00
+120                 1.00                          1.00
+  smallest n per family with Not met|null >= .90 and Met|one family .20 >= .90: 36
+
+SAMPLE-SIZE SIMULATION, C4 at window [1.0, 1.5, 2.0] (whole rule, both families; residual SD 0.125; noise x1.0; items per family)
+scenario  Met | D1 .10 only  Met | D1 .20 only  Met | D4 .20 only  Met | null  Met | null, D9 drift .05  Met | opposite .20/-.20
+n                                                                                                                               
+24                     0.13               0.89               0.86         0.0                       0.0                     0.99
+36                     0.16               0.97               0.97         0.0                       0.0                     1.00
+48                     0.19               0.99               0.99         0.0                       0.0                     1.00
+60                     0.23               1.00               1.00         0.0                       0.0                     1.00
+72                     0.28               1.00               1.00         0.0                       0.0                     1.00
+96                     0.29               1.00               1.00         0.0                       0.0                     1.00
+120                    0.33               1.00               1.00         0.0                       0.0                     1.00
+scenario  Not met | null  Not met | null, D9 drift .05
+n                                                     
+24                  0.20                          0.22
+36                  0.60                          0.61
+48                  0.84                          0.83
+60                  0.96                          0.94
+72                  0.98                          0.98
+96                  1.00                          1.00
+120                 1.00                          1.00
+  smallest n per family with Not met|null >= .90 and Met|one family .20 >= .90: 60
+
+SAMPLE-SIZE SIMULATION, C4 at window [1.0, 1.5, 2.0] (whole rule, both families; residual SD 0.156; noise x1.25; items per family)
+scenario  Met | D1 .10 only  Met | D1 .20 only  Met | D4 .20 only  Met | null  Met | null, D9 drift .05  Met | opposite .20/-.20
+n                                                                                                                               
+24                     0.10               0.74               0.70        0.01                      0.01                     0.93
+36                     0.12      
