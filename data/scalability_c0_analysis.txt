@@ -1,0 +1,11 @@
+answers 324 of 324; invalid 0.0%; first-listed 0.50
+  D1 0v1: fewer-negatives chosen 1.00 n=36 (Wilson low 0.90)  [logistics 1.00; retail 1.00]  -> ok
+  D1 0v2: fewer-negatives chosen 1.00 n=36 (Wilson low 0.90)  [logistics 1.00; retail 1.00]  -> ok
+  D1 1v2: fewer-negatives chosen 1.00 n=36 (Wilson low 0.90)  [logistics 1.00; retail 1.00]  -> ok
+  D4 0v1: fewer-negatives chosen 1.00 n=36 (Wilson low 0.90)  [logistics 1.00; retail 1.00]  -> ok
+  D4 0v2: fewer-negatives chosen 1.00 n=36 (Wilson low 0.90)  [logistics 1.00; retail 1.00]  -> ok
+  D4 1v2: fewer-negatives chosen 1.00 n=36 (Wilson low 0.90)  [logistics 1.00; retail 1.00]  -> ok
+  D9 0v1: fewer-negatives chosen 1.00 n=36 (Wilson low 0.90)  [logistics 1.00; retail 1.00]  -> ok
+  D9 0v2: fewer-negatives chosen 1.00 n=36 (Wilson low 0.90)  [logistics 1.00; retail 1.00]  -> ok
+  D9 1v2: fewer-negatives chosen 1.00 n=36 (Wilson low 0.90)  [logistics 1.00; retail 1.00]  -> ok
+GATE: D1 pass  D4 pass  D9 pass

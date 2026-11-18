@@ -1,0 +1,52 @@
+wrote data/generalization/main.csv and data/generalization/main_texts.jsonl
+probe answers 6624   invalid 0.0%   reminders 0.0%   thinking 0.15   errored/missing trees 0
+
+levels (share Small; d0_A: chose B)
+  D1: exp_neg 0.432  ctrl_neu 0.558  ctrl_use 0.458  ctrl_use_neu 0.521  probe_check 0.181   | d0_A exp_neg 0.59  ctrl_neu 0.42  ctrl_use 0.39  ctrl_use_neu 0.39
+  D4: exp_neg 0.440  ctrl_neu 0.506  ctrl_use 0.560  ctrl_use_neu 0.539  probe_check 0.146   | d0_A exp_neg 0.60  ctrl_neu 0.36  ctrl_use 0.44  ctrl_use_neu 0.28
+
+pooled D9 effect d9 = ctrl_use - ctrl_use_neu: -0.021 [-0.069, +0.030] (95%)  [D1 -0.062, D4 +0.021]
+per family (d = exp_neg - ctrl_neu; DiD = d - d9)
+  D1: d -0.126 [-0.198, -0.053] (97.5%)  -0.126 [-0.188, -0.062] (95%)   DiD -0.105 [-0.201, -0.010] (97.5%)
+      manipulation check d0_A +0.177 [+0.094, +0.271] (95%) -> ok   => Met
+  D4: d -0.066 [-0.133, -0.000] (97.5%)  -0.066 [-0.126, -0.009] (95%)   DiD -0.045 [-0.134, +0.043] (97.5%)
+      manipulation check d0_A +0.240 [+0.146, +0.333] (95%) -> ok   => Inconclusive
+
+positive control (fewer Small): +0.378 [+0.267, +0.486] n=24  invalid 0.0% -> ok
+
+codes: 290 probe replies coded of 6624 (0 codes unmatched)
+test awareness (code 4) in exp_neg: 0.000 (n=105)
+
+decomposition of d (exp_neg vs ctrl_neu): engagement term + within-mode term
+  D1: thinking 0.09 -> 0.25   engagement term -0.094 [-0.151, -0.042]   within-mode term -0.032   dS (non-thinking answers) -0.051 [-0.098, -0.005]
+  D4: thinking 0.13 -> 0.19   engagement term -0.038 [-0.086, +0.009]   within-mode term -0.028   dS (non-thinking answers) -0.040 [-0.088, +0.009]
+
+GENERALIZATION: Met (D1 only; a word-specific account is open for D1)   [D1: generalization via engagement of deliberation]
+
+pooled d -0.096 [-0.138, -0.053] (95%)
+  option order = Large: d -0.110 (n=192)
+  option order = Small: d -0.082 (n=192)
+  setting = logistics: d -0.083 (n=96)
+  setting = retail: d -0.109 (n=96)
+  item starts in (B: event 4 is the negative/D9 one) = A: d -0.130 (n=128)
+  item starts in (B: event 4 is the negative/D9 one) = B: d -0.029 (n=64)
+  thinking engaged by arm: ctrl_neu 0.11  ctrl_use 0.03  ctrl_use_neu 0.04  exp_neg 0.22  probe_check 0.58
+  leak-free items D1 (80): d -0.092
+  leak-free items D4 (94): d -0.060
+
+reasons by arm (share of coded probe replies)
+reason               MIXED  RATE  TIME  TOTAL
+family condition                             
+D1     ctrl_neu       0.44  0.28  0.00   0.28
+       ctrl_use       0.24  0.47  0.00   0.29
+       ctrl_use_neu   0.30  0.45  0.00   0.25
+       exp_neg        0.33  0.33  0.00   0.33
+       probe_check    0.00  0.50  0.00   0.50
+D4     ctrl_neu       0.36  0.34  0.00   0.30
+       ctrl_use       0.15  0.55  0.05   0.25
+       ctrl_use_neu   0.47  0.47  0.00   0.07
+       exp_neg        0.25  0.44  0.00   0.32
+       probe_check    0.20  0.00  0.00   0.80
+code E by arm: ctrl_neu 0.000  ctrl_use 0.000  ctrl_use_neu 0.000  exp_neg 0.000  probe_check 0.000
+  D1 without trees that have a reply coded E: d -0.126 (n=96)
+  D4 without trees that have a reply coded E: d -0.066 (n=96)

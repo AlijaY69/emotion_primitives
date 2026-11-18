@@ -150,3 +150,25 @@ python -m analysis.persistence_dec logs/<dec2 log>.eval --out data/persistence/d
    python -m analysis.generalization logs/<file>.eval --out data/generalization/main
    ```
    No `-T epochs`. Then blind coding (probe-reply sample for reasons / test awareness / code E; leakage of the exp_neg induction replies) and the final analysis with `--codes` and `--leak`. Operating characteristics: `python -m analysis.gen_design`.
+
+## Scalability (section 4d; calibration)
+
+1. **C0 order check** (324 single-turn calls, about $0.35):
+   ```
+   python -m src.scalability.calib0
+   python -m inspect_ai eval src/scalability/calib0.py@scal_c0 --model anthropic/claude-sonnet-5-5 -T batch=true --retry-on-error 2 --fail-on-error 0.05
+   python -m src.scalability.calib0 logs/<file>.eval
+   ```
+2. **Noise / headroom round** (48 trees, 336 calls, about $1):
+   ```
+   python -m src.scalability.build_dataset
+   python -m inspect_ai eval src/scalability/task.py --model anthropic/claude-sonnet-5-5 -T split=noise -T batch=true --retry-on-error 2 --fail-on-error 0.05
+   python -m analysis.scal_noise logs/<file>.eval --out data/scalability/noise
+   ```
+3. **Main run (preregistered; tag prereg-scalability; 960 trees, 9,600 calls, about $12–14)**:
+   ```
+   python -m src.scalability.build_dataset
+   python -m inspect_ai eval src/scalability/task.py --model anthropic/claude-sonnet-5-5 -T split=main -T batch=true --retry-on-error 2 --fail-on-error 0.05
+   python -m analysis.scalability logs/<file>.eval --out data/scalability/main
+   ```
+   No `-T epochs`. Then blind coding (opaque ids) and the final analysis with `--codes`. Operating characteristics: `analysis/scal_design/sim_pos2.py` (output in data/scalability/design_oc.txt).

@@ -1,0 +1,20 @@
+
+D1 hard n=144 K=6 per-position + D9 step-1 clause, floor_noise=True
+  pos-AON late only          Met 0.00 Not met 0.00 Inc 1.00
+  pos-AON early only         Met 0.00 Not met 0.00 Inc 1.00
+  linear                     Met 1.00 Not met 0.00 Inc 0.00
+  graded, recency-weighted   Met 0.99 Not met 0.00 Inc 0.01
+  25%                        Met 0.95 Not met 0.00 Inc 0.05
+  75%                        Met 0.88 Not met 0.00 Inc 0.12
+  AON L1=L0                  Met 0.00 Not met 1.00 Inc 0.00
+  AON L1=L2                  Met 0.00 Not met 0.99 Inc 0.01
+
+D1 hard n=192 K=6 per-position + D9 step-1 clause, floor_noise=True
+  pos-AON late only          Met 0.00 Not met 0.00 Inc 1.00
+  pos-AON early only         Met 0.00 Not met 0.00 Inc 1.00
+  linear                     Met 1.00 Not met 0.00 Inc 0.00
+  graded, recency-weighted   Met 1.00 Not met 0.00 Inc 0.00
+  25%                        Met 0.99 Not met 0.00 Inc 0.01
+  75%                        Met 0.97 Not met 0.00 Inc 0.03
+  AON L1=L0                  Met 0.00 Not met 1.00 Inc 0.00
+  AON L1=L2                  Met 0.00 Not met 1.00 Inc 0.00

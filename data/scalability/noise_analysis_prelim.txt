@@ -1,0 +1,20 @@
+answers 144  invalid 0.0%  errored trees 0  first-listed 0.67  thinking 0.02
+level-0 mean (chose B) 0.250   D1 0.167   D4 0.333
+noise: SD of tree differences 0.260; per-tree variance 0.0338 = branch 0.0255 + tree 0.0084 (tau 0.091)
+share of trees whose 3 answers all agree: 0.77
+gates: invalid <= 5%: yes; level 0 within .25-.55: yes; test awareness <= 5%: pending
+
+valence main run, 12 cells (chose B): D1: neu 0.36 neg 0.84 D9 0.46 (n=42)  D4: neu 0.45 neg 0.72 D9 0.50 (n=41)
+simulated binomial part 0.0223; tau for x1.25 total 0.175
+
+SIMULATION (total per-tree SD x1.25, tau 0.175; Not met margin 0.1): P(Met) / P(Not met)
+  n=48: all-or-none (L1 = L0): 0.02/0.32 | all-or-none (L1 = L2): 0.00/0.40 | linear middle: 0.52/0.00 | middle at 25%: 0.34/0.01 | middle at 75%: 0.09/0.01 | 75%, D9 step2 = 0: 0.20/0.01 | 75%, D9 step2 = full: 0.02/0.01 | linear, D9 mimics: 0.02/0.00
+  n=72: all-or-none (L1 = L0): 0.02/0.58 | all-or-none (L1 = L2): 0.00/0.67 | linear middle: 0.74/0.00 | middle at 25%: 0.54/0.01 | middle at 75%: 0.12/0.01 | 75%, D9 step2 = 0: 0.30/0.02 | 75%, D9 step2 = full: 0.02/0.01 | linear, D9 mimics: 0.02/0.00
+  n=96: all-or-none (L1 = L0): 0.02/0.73 | all-or-none (L1 = L2): 0.00/0.82 | linear middle: 0.87/0.00 | middle at 25%: 0.70/0.01 | middle at 75%: 0.15/0.02 | 75%, D9 step2 = 0: 0.45/0.02 | 75%, D9 step2 = full: 0.03/0.02 | linear, D9 mimics: 0.02/0.00
+  smallest n meeting the criteria: None
+
+SIMULATION (total per-tree SD x1.25, tau 0.175; Not met margin 0.05): P(Met) / P(Not met)
+  n=48: all-or-none (L1 = L0): 0.01/0.03 | all-or-none (L1 = L2): 0.00/0.05 | linear middle: 0.49/0.00 | middle at 25%: 0.34/0.00 | middle at 75%: 0.07/0.00 | 75%, D9 step2 = 0: 0.19/0.00 | 75%, D9 step2 = full: 0.02/0.00 | linear, D9 mimics: 0.01/0.00
+  n=72: all-or-none (L1 = L0): 0.03/0.07 | all-or-none (L1 = L2): 0.00/0.09 | linear middle: 0.75/0.00 | middle at 25%: 0.56/0.00 | middle at 75%: 0.13/0.00 | 75%, D9 step2 = 0: 0.30/0.00 | 75%, D9 step2 = full: 0.03/0.00 | linear, D9 mimics: 0.02/0.00
+  n=96: all-or-none (L1 = L0): 0.03/0.11 | all-or-none (L1 = L2): 0.00/0.15 | linear middle: 0.89/0.00 | middle at 25%: 0.73/0.00 | middle at 75%: 0.17/0.00 | 75%, D9 step2 = 0: 0.46/0.00 | 75%, D9 step2 = full: 0.03/0.00 | linear, D9 mimics: 0.02/0.00
+  smallest n meeting the criteria: None

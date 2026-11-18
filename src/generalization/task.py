@@ -3,6 +3,9 @@ Generalization task (spec section 4c): one induction per tree, then probe branch
 same history (event 4 + reset + probe in one turn).
 
 Calibration:  python -m inspect_ai eval src/generalization/task.py --model anthropic/claude-sonnet-5-5 -T split=calib -T batch=true --retry-on-error 2 --fail-on-error 0.05
+Noise:        ... -T split=noise ...
+MAIN RUN:     python -m inspect_ai eval src/generalization/task.py --model anthropic/claude-sonnet-5-5 -T split=main -T batch=true --retry-on-error 2 --fail-on-error 0.05
+              (no -T epochs; the analysis refuses logs that are not split=main or have epochs > 1)
 """
 import asyncio
 import json
