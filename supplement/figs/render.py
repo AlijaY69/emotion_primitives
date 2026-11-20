@@ -1,4 +1,5 @@
-# Copy of /home/claude/figs/render.py; page height read from the SVG viewBox (width fixed at 1600).
+# Variant of figures/render.py: page size read from the SVG viewBox (the figures are 1600 wide).
+# Usage: python render.py <in.svg> <out.png> <out.pdf> <scale>
 import sys, asyncio, pathlib, re
 from playwright.async_api import async_playwright
 async def main(svg, png, pdf, scale):
