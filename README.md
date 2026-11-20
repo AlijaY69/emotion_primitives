@@ -20,8 +20,10 @@ is in `CITATION.cff`.
 
 ## License
 
-Code is released under the MIT License (`LICENSE`). The contents of `materials/`, `data/` and `supplement/`
-are released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- **Code** (all `*.py` files and other scripts, such as `supplement/build_appendix.js`): MIT License (`LICENSE`).
+- **Everything else**: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). This includes `materials/`,
+  `data/`, `supplement/` (text, figures and the `.docx`), `figures/`, `spec.md` and the non-code files in
+  `hand_check/` (coding sheet, answer key, coder inputs and outputs, results).
 
 ## Repository layout
 
