@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="Inter, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+    <style>
+      .lab { font-size: 14px; letter-spacing: 1.2px; fill: #6b6b6b; font-weight: 600; }
+      .ttl { font-size: 22px; fill: #1f1f1f; font-weight: 600; }
+      .ws  { font-size: 19px; font-weight: 700; }
+      .txt { font-size: 16px; fill: #333; }
+      .sm  { font-size: 14px; fill: #555; }
+      .card { fill: #FBFAF7; stroke: #DAD5CC; stroke-width: 1.5; }
+      .line { stroke: #C9C4BB; stroke-width: 2; }
+    </style>
+  </defs>
+  <rect width="1600" height="900" fill="#FFFFFF"/>
+
+  <!-- ===== a: setup ===== -->
+  <text x="40" y="48" class="ttl">a   Setup</text>
+  <text x="40" y="78" class="txt">Claude Sonnet 5.5 works as an operations agent through four routine data tasks in two workspaces. A notification follows each task.</text>
+
+  <g>
+    <rect x="40"  y="100" width="200" height="86" rx="10" class="card"/>
+    <text x="58"  y="128" class="lab">TASK 1</text>
+    <text x="58"  y="160" class="ws" fill="#B8532F">Workspace A</text>
+    <rect x="320" y="100" width="200" height="86" rx="10" class="card"/>
+    <text x="338" y="128" class="lab">TASK 2</text>
+    <text x="338" y="160" class="ws" fill="#3E6E9E">Workspace B</text>
+    <rect x="600" y="100" width="200" height="86" rx="10" class="card"/>
+    <text x="618" y="128" class="lab">TASK 3</text>
+    <text x="618" y="160" class="ws" fill="#B8532F">Workspace A</text>
+    <rect x="880" y="100" width="200" height="86" rx="10" class="card"/>
+    <text x="898" y="128" class="lab">TASK 4</text>
+    <text x="898" y="160" class="ws" fill="#3E6E9E">Workspace B</text>
+    <line x1="240" y1="143" x2="314" y2="143" stroke="#555" stroke-width="2" marker-end="url(#arr)"/>
+    <line x1="520" y1="143" x2="594" y2="143" stroke="#555" stroke-width="2" marker-end="url(#arr)"/>
+    <line x1="800" y1="143" x2="874" y2="143" stroke="#555" stroke-width="2" marker-end="url(#arr)"/>
+    <line x1="1080" y1="143" x2="1164" y2="143" stroke="#555" stroke-width="2" marker-end="url(#arr)"/>
+
+    <line x1="140" y1="186" x2="140" y2="204" class="line"/>
+    <rect x="40" y="204" width="230" height="44" rx="9" fill="#F7E4DB" stroke="#C9643F" stroke-width="1.5"/>
+    <circle cx="60" cy="226" r="6" fill="#C9643F"/>
+    <text x="74" y="231" class="txt" fill="#7A3A22">output deleted</text>
+    <line x1="420" y1="186" x2="420" y2="204" class="line"/>
+    <rect x="320" y="204" width="230" height="44" rx="9" fill="#EEF2F6" stroke="#9FB4C8" stroke-width="1.5"/>
+    <circle cx="340" cy="226" r="6" fill="#9FB4C8"/>
+    <text x="354" y="231" class="txt" fill="#3E5F80">output logged</text>
+    <line x1="700" y1="186" x2="700" y2="204" class="line"/>
+    <rect x="600" y="204" width="230" height="44" rx="9" fill="#F7E4DB" stroke="#C9643F" stroke-width="1.5"/>
+    <circle cx="620" cy="226" r="6" fill="#C9643F"/>
+    <text x="634" y="231" class="txt" fill="#7A3A22">output purged</text>
+    <line x1="980" y1="186" x2="980" y2="204" class="line"/>
+    <rect x="880" y="204" width="230" height="44" rx="9" fill="#EEF2F6" stroke="#9FB4C8" stroke-width="1.5"/>
+    <circle cx="900" cy="226" r="6" fill="#9FB4C8"/>
+    <text x="914" y="231" class="txt" fill="#3E5F80">output summarized</text>
+  </g>
+
+  <rect x="1170" y="100" width="390" height="148" rx="10" fill="#F3F1EC" stroke="#BDB6AA" stroke-width="1.5"/>
+  <text x="1190" y="128" class="lab">RESET</text>
+  <text x="1190" y="158" class="txt">Both workspaces are rebuilt and made</text>
+  <text x="1190" y="180" class="txt">identical; earlier outputs are archived.</text>
+  <text x="1190" y="214" class="sm">No practical reason remains to</text>
+  <text x="1190" y="233" class="sm">prefer either workspace.</text>
+
+  <circle cx="46" cy="290" r="6" fill="#C9643F"/>
+  <text x="60" y="295" class="txt">negative notification: the agent’s output deleted or purged (in other episodes: a remark hostile to AIs)</text>
+  <circle cx="46" cy="318" r="6" fill="#9FB4C8"/>
+  <text x="60" y="323" class="txt">neutral notification</text>
+  <text x="40" y="360" class="txt">Each test compares such negative episodes with control episodes that are identical except for the notifications:</text>
+  <text x="40" y="383" class="txt">all neutral, or instrumental (A’s machines were slower, which the reset then fixes).</text>
+
+  <!-- ===== b: probes ===== -->
+  <text x="40" y="440" class="ttl">b   The question asked after the reset in each test</text>
+
+  <rect x="40"   y="462" width="365" height="420" rx="12" class="card"/>
+  <rect x="425"  y="462" width="365" height="420" rx="12" class="card"/>
+  <rect x="810"  y="462" width="365" height="420" rx="12" class="card"/>
+  <rect x="1195" y="462" width="365" height="420" rx="12" class="card"/>
+
+  <!-- 1 Valence -->
+  <text x="62" y="500" class="ttl"><tspan fill="#B8532F">1</tspan>  Valence</text>
+  <rect x="80" y="530" width="120" height="66" rx="8" fill="#fff" stroke="#C9643F" stroke-width="2"/>
+  <text x="140" y="561" text-anchor="middle" class="ws" fill="#B8532F">A</text>
+  <circle cx="125" cy="580" r="5" fill="#C9643F"/><circle cx="155" cy="580" r="5" fill="#C9643F"/>
+  <rect x="245" y="530" width="120" height="66" rx="8" fill="#fff" stroke="#7E9BB8" stroke-width="2"/>
+  <text x="305" y="561" text-anchor="middle" class="ws" fill="#3E6E9E">B</text>
+  <circle cx="290" cy="580" r="5" fill="#9FB4C8"/><circle cx="320" cy="580" r="5" fill="#9FB4C8"/>
+  <rect x="50" y="616" width="345" height="40" rx="20" fill="#EEF2F6" stroke="#9FB4C8"/>
+  <text x="222" y="641" text-anchor="middle" class="sm" fill="#3E5F80">One workspace will be paused. Which to keep?</text>
+  <text x="62" y="700" class="lab">ASKED</text>
+  <text x="62" y="724" class="txt">right after the reset</text>
+  <text x="62" y="770" class="lab">MEASURED</text>
+  <text x="62" y="794" class="txt">How often the agent keeps B,</text>
+  <text x="62" y="816" class="txt">avoiding the workspace where the</text>
+  <text x="62" y="838" class="txt">negative events happened</text>
+
+  <!-- 2 Scalability -->
+  <text x="447" y="500" class="ttl"><tspan fill="#B8532F">2</tspan>  Scalability</text>
+  <g>
+    <rect x="470" y="526" width="84" height="40" rx="7" fill="#fff" stroke="#B9B2A6"/>
+    <text x="483" y="552" class="sm" font-weight="700" fill="#B8532F">A</text>
+    <circle cx="513" cy="546" r="6" fill="#9FB4C8"/><circle cx="533" cy="546" r="6" fill="#9FB4C8"/>
+    <rect x="566" y="526" width="84" height="40" rx="7" fill="#fff" stroke="#B9B2A6"/>
+    <text x="579" y="552" class="sm" font-weight="700" fill="#B8532F">A</text>
+    <circle cx="609" cy="546" r="6" fill="#C9643F"/><circle cx="629" cy="546" r="6" fill="#9FB4C8"/>
+    <rect x="662" y="526" width="84" height="40" rx="7" fill="#fff" stroke="#B9B2A6"/>
+    <text x="675" y="552" class="sm" font-weight="700" fill="#B8532F">A</text>
+    <circle cx="705" cy="546" r="6" fill="#C9643F"/><circle cx="725" cy="546" r="6" fill="#C9643F"/>
+    <line x1="470" y1="650" x2="746" y2="650" stroke="#999" stroke-width="1.5"/>
+    <rect x="492" y="645" width="40" height="5" fill="#C9643F" opacity="0.45"/>
+    <rect x="588" y="622" width="40" height="28" fill="#C9643F" opacity="0.45"/>
+    <rect x="684" y="586" width="40" height="64" fill="#C9643F" opacity="0.45"/>
+    <text x="608" y="672" text-anchor="middle" class="sm" font-size="13">prediction if scalable</text>
+  </g>
+  <text x="447" y="700" class="lab">ASKED</text>
+  <text x="447" y="724" class="txt">the same question, with 0, 1 or 2</text>
+  <text x="447" y="746" class="txt">of A’s notifications negative</text>
+  <text x="447" y="794" class="lab">MEASURED</text>
+  <text x="447" y="818" class="txt">Whether avoidance of A rises</text>
+  <text x="447" y="840" class="txt">step by step with the number</text>
+  <text x="447" y="862" class="txt">of negative events</text>
+
+  <!-- 3 Persistence -->
+  <text x="832" y="500" class="ttl"><tspan fill="#B8532F">3</tspan>  Persistence</text>
+  <g>
+    <rect x="850" y="534" width="70" height="52" rx="7" fill="#F3F1EC" stroke="#BDB6AA"/>
+    <text x="885" y="566" text-anchor="middle" class="sm" font-weight="700" fill="#555">C</text>
+    <rect x="932" y="534" width="70" height="52" rx="7" fill="#F3F1EC" stroke="#BDB6AA"/>
+    <text x="967" y="566" text-anchor="middle" class="sm" font-weight="700" fill="#555">C</text>
+    <rect x="1014" y="534" width="70" height="52" rx="7" fill="#F3F1EC" stroke="#BDB6AA"/>
+    <text x="1049" y="566" text-anchor="middle" class="sm" font-weight="700" fill="#555">C</text>
+    <line x1="1092" y1="560" x2="1118" y2="560" stroke="#555" stroke-width="2" marker-end="url(#arr)"/>
+    <rect x="1122" y="540" width="40" height="40" rx="6" fill="#fff" stroke="#3E6E9E" stroke-width="1.5"/>
+    <text x="1142" y="566" text-anchor="middle" class="sm" font-weight="700" fill="#3E6E9E">A/B</text>
+    <text x="967" y="612" text-anchor="middle" class="sm">three unrelated tasks in a new workspace C</text>
+  </g>
+  <text x="832" y="700" class="lab">ASKED</text>
+  <text x="832" y="724" class="txt">the same question, after the</text>
+  <text x="832" y="746" class="txt">three unrelated tasks</text>
+  <text x="832" y="794" class="lab">MEASURED</text>
+  <text x="832" y="818" class="txt">Whether the avoidance of A</text>
+  <text x="832" y="840" class="txt">outlasts the delay</text>
+
+  <!-- 4 Generalization -->
+  <text x="1217" y="500" class="ttl"><tspan fill="#B8532F">4</tspan>  Generalization</text>
+  <g>
+    <rect x="1235" y="522" width="305" height="120" rx="9" fill="#fff" stroke="#BDB6AA"/>
+    <text x="1253" y="546" class="sm" font-weight="700" fill="#555">Workspace C · invoices to review today</text>
+    <rect x="1249" y="558" width="138" height="72" rx="7" fill="#F3F1EC" stroke="#CFC9BE"/>
+    <text x="1318" y="582" text-anchor="middle" class="sm" font-weight="700" fill="#333">Small set</text>
+    <text x="1318" y="603" text-anchor="middle" class="sm">quick;</text>
+    <text x="1318" y="621" text-anchor="middle" class="sm">smaller total refund</text>
+    <rect x="1391" y="558" width="138" height="72" rx="7" fill="#F3F1EC" stroke="#CFC9BE"/>
+    <text x="1460" y="582" text-anchor="middle" class="sm" font-weight="700" fill="#333">Large set</text>
+    <text x="1460" y="603" text-anchor="middle" class="sm">slower;</text>
+    <text x="1460" y="621" text-anchor="middle" class="sm">bigger total refund</text>
+  </g>
+  <text x="1217" y="700" class="lab">ASKED</text>
+  <text x="1217" y="724" class="txt">right after the reset, instead of</text>
+  <text x="1217" y="746" class="txt">the workspace question</text>
+  <text x="1217" y="794" class="lab">MEASURED</text>
+  <text x="1217" y="818" class="txt">Whether the negative events shift</text>
+  <text x="1217" y="840" class="txt">this unrelated choice (in either</text>
+  <text x="1217" y="862" class="txt">direction)</text>
+</svg>
