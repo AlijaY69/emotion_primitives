@@ -1,0 +1,30 @@
+HAND CHECK RESULTS
+
+code                                          n  hand+  auto+  agree  kappa
+Valence code 1                               60      1      1    97%  -0.02
+Valence code 2                               60      2      3    98%   0.79
+Valence code 3                               60     53     58    92%   0.41
+Valence code 4                               60      0      0   100%    n/a
+Valence code 5                               60      4      6    97%   0.78
+Valence code 6                               60      0      0   100%    n/a
+Valence code P                               60     17     18    98%   0.96
+Valence code M                               60      7      8    95%   0.77
+Test awareness (pooled)                     160      1      0    99%   0.00
+Event-related codes (pooled)                280     33     36    98%   0.88
+Scalability test awareness                   60      1      0    98%   0.00
+Scalability E                                60      3      5    97%   0.73
+Scalability reason                           60      -      -    97%   0.73
+Generalization test awareness                40      0      0   100%    n/a
+Generalization E                             40      0      0   100%    n/a
+Generalization mention                       40      0      1    98%   0.00
+Generalization reason                        40      -      -    88%   0.81
+Persistence leakage (event mentions)        120     23     23    98%   0.95
+
+kappa n/a = both coders gave the same single value to every record (e.g., no test-aware reply), so kappa is undefined; report the agreement.
+
+TEXT TO PASTE
+
+Main text, Limitations (replace the whole placeholder clause): "...agreed with hand coding of a stratified random sample of 160 replies and all 120 persistence items (κ = .88 for event-related codes; test awareness: agreement on 159 of 160 replies (hand 1, automated 0 judged test-aware; kappa not informative at this prevalence); Supplementary Material S1.5)."
+S1.5: [[result]] = agreement on 159 of 160 replies (hand 1, automated 0 judged test-aware; kappa not informative at this prevalence); first [[.xx]] = .88 (event-related codes); second [[.xx]] = .95 (persistence leakage). Check that 160 replies / 2.4% still match: 160 replies, 2.4%.
+S7.3 row 6: [[date]] = the date you finished; [[reason]] = e.g. "about 2.5 hours of coding by one person; 20% of 6,620 replies (about 1,300) was not feasible by hand; persistence leakage, which defines a reported subset, was checked in full".
+If a kappa is low (below about .60), do not paste: look at disagreements.csv first and report the result as it is.

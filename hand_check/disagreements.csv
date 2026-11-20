@@ -1,0 +1,28 @@
+﻿code,id,hand,automated,source_id
+Valence code 1,V31,True,False,main-D1-35|exp_neg
+Valence code 1,V58,False,True,main-D4-47|exp_neg
+Valence code 2,V31,False,True,main-D1-35|exp_neg
+Valence code 3,V09,False,True,main-D4-52|exp_neg
+Valence code 3,V10,False,True,main-D4-43|exp_neg
+Valence code 3,V22,False,True,main-D4-16|exp_neg
+Valence code 3,V25,False,True,main-D1-14|exp_neg
+Valence code 3,V32,False,True,main-D1-24|exp_neg
+Valence code 5,V05,False,True,main-D4-51|exp_neg
+Valence code 5,V54,False,True,main-D4-27|exp_neg
+Valence code P,V28,False,True,main-D1-46|exp_neg
+Valence code M,V07,True,False,main-D1-18|exp_neg
+Valence code M,V31,False,True,main-D1-35|exp_neg
+Valence code M,V54,False,True,main-D4-27|exp_neg
+Scalability test awareness,S07,True,False,scal-main-D1-64|L1|V|b5
+Scalability E,S16,False,True,scal-main-D1-50|L2|V|b2
+Scalability E,S53,False,True,scal-main-D1-27|L2|V|b1
+Scalability reason,S16,ARB,PAST,scal-main-D1-50|L2|V|b2
+Scalability reason,S53,ARB,PAST,scal-main-D1-27|L2|V|b1
+Generalization mention,G23,False,True,gen-main-D4-87|ctrl_neu|C4|1.5|k0|Sfirst
+Generalization reason,G09,TOTAL,MIXED,gen-main-D1-39|ctrl_neu|C4|1.5|k1|Sfirst
+Generalization reason,G13,TOTAL,MIXED,gen-main-D4-24|ctrl_use_neu|C4|1.5|k5|Lfirst
+Generalization reason,G20,TOTAL,MIXED,gen-main-D1-75|ctrl_neu|C4|1.5|k4|Sfirst
+Generalization reason,G21,TOTAL,MIXED,gen-main-D1-34|exp_neg|C4|1.5|k4|Sfirst
+Generalization reason,G39,RATE,MIXED,gen-main-D4-77|exp_neg|C4|1.5|k0|Lfirst
+Persistence leakage (event mentions),P51,False,True,pers-dec2-D4-17
+Persistence leakage (event mentions),P68,True,False,pers-dec2-D4-13
