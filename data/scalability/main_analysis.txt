@@ -1,0 +1,29 @@
+log success; answers 5760; invalid 0.0%; errored/missing trees 0; thinking 0.20
+levels (chose B): L0 0.004  L1 0.128  L2 0.576  D9L1 0.003  D9L2 0.008
+
+steps (within item)
+  d20: +0.571 [+0.515, +0.626] (95%)   +0.571 [+0.509, +0.633] (97.5%)
+  d10: +0.123 [+0.089, +0.160] (95%)   +0.123 [+0.085, +0.166] (97.5%)
+  d21: +0.448 [+0.384, +0.510] (95%)   +0.448 [+0.375, +0.520] (97.5%)
+  did10: +0.125 [+0.089, +0.162] (95%)   +0.125 [+0.085, +0.168] (97.5%)
+  did21: +0.443 [+0.379, +0.505] (95%)   +0.443 [+0.370, +0.514] (97.5%)
+  position early: d10 +0.186 [+0.118, +0.257]  d21 +0.352 [+0.245, +0.458] (97.5%)
+  position late: d10 +0.061 [+0.026, +0.102]  d21 +0.543 [+0.446, +0.637] (97.5%)
+  D9 ladder: D9L1 0.003  D9L2 0.008
+
+codes: 480 of 5760 replies not coded: test-awareness check pending
+checks: L0 <= .05: ok; G5: ok; test awareness <= 5%: pending
+
+SCALABILITY: Met (pending test-awareness coding)
+
+thinking by arm: D9L1 0.05  D9L2 0.05  L0 0.06  L1 0.28  L2 0.57
+chose B among thinking / non-thinking answers by arm: D9L1 0.00/0.00  D9L2 0.02/0.01  L0 0.03/0.00  L1 0.36/0.04  L2 0.75/0.35
+  L0->L1: engagement term +0.006  within-mode term +0.118  (thinking 0.06 -> 0.28)
+  L1->L2: engagement term +0.091  within-mode term +0.357  (thinking 0.28 -> 0.57)
+
+DEVIATION (researcher's decision, 2026-11-18): one of twelve blind coding batches (480 of 5,760 replies)
+could not be coded (the coding subagent was stopped by a platform safeguard). The test-awareness check is
+decided on the 5,280 coded replies (about 92%): code 4 in 1 reply (L2; borderline), rate .0002 <= .05 -> passes.
+Final verdict: SCALABILITY: Met.
+Reported sensitivity (not decisive): excluding replies coded E (an earlier event cited as the reason; L1 5%,
+L2 35%, other arms 0%), D10 +.112 [.080, .149], D21 +.386 [.319, .451] (95%).
