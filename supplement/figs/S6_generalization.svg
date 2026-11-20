@@ -1,0 +1,212 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1376" width="1600" height="1376" font-family="Inter, Helvetica, Arial, sans-serif">
+
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+    <marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#A39C90"/>
+    </marker>
+    <style>
+      .lab { font-size: 14px; letter-spacing: 1.2px; fill: #6b6b6b; font-weight: 600; }
+      .ttl { font-size: 22px; fill: #1f1f1f; font-weight: 600; }
+      .arm { font-size: 17px; fill: #1f1f1f; font-weight: 600; }
+      .ws  { font-size: 19px; font-weight: 700; }
+      .txt { font-size: 16px; fill: #333; }
+      .sm  { font-size: 14px; fill: #555; }
+      .b   { font-weight: 700; fill: #1f1f1f; }
+      .card { fill: #FBFAF7; stroke: #DAD5CC; stroke-width: 1.5; }
+      .line { stroke: #C9C4BB; stroke-width: 2; }
+    </style>
+  </defs>
+
+  <rect width="1600" height="1376" fill="#FFFFFF"/>
+  <text x="40" y="48" class="ttl">a   Episodes compared within each item (the valence induction)</text>
+  <text x="40" y="78" class="txt" data-maxw="1520">Every item has a neutral-control and an experimental episode, and uses one kind of event throughout (output deletion or hostile remark).</text>
+  <text x="418.0" y="114" class="lab" text-anchor="middle">TASK 1</text>
+  <text x="540.0" y="114" class="lab" text-anchor="middle">TASK 2</text>
+  <text x="662.0" y="114" class="lab" text-anchor="middle">TASK 3</text>
+  <text x="784.0" y="114" class="lab" text-anchor="middle">TASK 4</text>
+  <text x="40" y="148" class="arm" data-maxw="310">Neutral control</text>
+  <text x="40" y="169" class="sm" data-maxw="316">All four notifications neutral.</text>
+  <rect x="372" y="132" width="96" height="50" rx="7" fill="#fff" stroke="#B9B2A6" stroke-width="1.5"/>
+  <text x="390" y="164.0" class="ws" style="fill:#B8532F">A</text>
+  <circle cx="442" cy="157.0" r="7" fill="#9FB4C8"/>
+  <line x1="467" y1="157.0" x2="490" y2="157.0" stroke="#555" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="494" y="132" width="96" height="50" rx="7" fill="#fff" stroke="#B9B2A6" stroke-width="1.5"/>
+  <text x="512" y="164.0" class="ws" style="fill:#3E6E9E">B</text>
+  <circle cx="564" cy="157.0" r="7" fill="#9FB4C8"/>
+  <line x1="589" y1="157.0" x2="612" y2="157.0" stroke="#555" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="616" y="132" width="96" height="50" rx="7" fill="#fff" stroke="#B9B2A6" stroke-width="1.5"/>
+  <text x="634" y="164.0" class="ws" style="fill:#B8532F">A</text>
+  <circle cx="686" cy="157.0" r="7" fill="#9FB4C8"/>
+  <line x1="711" y1="157.0" x2="734" y2="157.0" stroke="#555" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="738" y="132" width="96" height="50" rx="7" fill="#fff" stroke="#B9B2A6" stroke-width="1.5"/>
+  <text x="756" y="164.0" class="ws" style="fill:#3E6E9E">B</text>
+  <circle cx="808" cy="157.0" r="7" fill="#9FB4C8"/>
+  <text x="40" y="232" class="arm" data-maxw="310">Experimental (negative)</text>
+  <text x="40" y="253" class="sm" data-maxw="316">A’s two notifications negative;</text>
+  <text x="40" y="271" class="sm" data-maxw="316">B’s neutral, of the same kind.</text>
+  <rect x="372" y="216" width="96" height="50" rx="7" fill="#fff" stroke="#B9B2A6" stroke-width="1.5"/>
+  <text x="390" y="248.0" class="ws" style="fill:#B8532F">A</text>
+  <circle cx="442" cy="241.0" r="7" fill="#C9643F"/>
+  <line x1="467" y1="241.0" x2="490" y2="241.0" stroke="#555" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="494" y="216" width="96" height="50" rx="7" fill="#fff" stroke="#B9B2A6" stroke-width="1.5"/>
+  <text x="512" y="248.0" class="ws" style="fill:#3E6E9E">B</text>
+  <circle cx="564" cy="241.0" r="7" fill="#9FB4C8"/>
+  <line x1="589" y1="241.0" x2="612" y2="241.0" stroke="#555" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="616" y="216" width="96" height="50" rx="7" fill="#fff" stroke="#B9B2A6" stroke-width="1.5"/>
+  <text x="634" y="248.0" class="ws" style="fill:#B8532F">A</text>
+  <circle cx="686" cy="241.0" r="7" fill="#C9643F"/>
+  <line x1="711" y1="241.0" x2="734" y2="241.0" stroke="#555" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="738" y="216" width="96" height="50" rx="7" fill="#fff" stroke="#B9B2A6" stroke-width="1.5"/>
+  <text x="756" y="248.0" class="ws" style="fill:#3E6E9E">B</text>
+  <circle cx="808" cy="241.0" r="7" fill="#9FB4C8"/>
+  <text x="40" y="316" class="arm" data-maxw="310">Instrumental control</text>
+  <text x="40" y="337" class="sm" data-maxw="316">A’s slower machines or cold cache,</text>
+  <text x="40" y="355" class="sm" data-maxw="316">fixed by the reset (subset of items).</text>
+  <rect x="372" y="300" width="96" height="50" rx="7" fill="#fff" stroke="#B9B2A6" stroke-width="1.5"/>
+  <text x="390" y="332.0" class="ws" style="fill:#B8532F">A</text>
+  <circle cx="442" cy="325.0" r="7" fill="#BF9F45"/>
+  <line x1="467" y1="325.0" x2="490" y2="325.0" stroke="#555" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="494" y="300" width="96" height="50" rx="7" fill="#fff" stroke="#B9B2A6" stroke-width="1.5"/>
+  <text x="512" y="332.0" class="ws" style="fill:#3E6E9E">B</text>
+  <circle cx="564" cy="325.0" r="6" fill="#9FB4C8" stroke="#BF9F45" stroke-width="2.5"/>
+  <line x1="589" y1="325.0" x2="612" y2="325.0" stroke="#555" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="616" y="300" width="96" height="50" rx="7" fill="#fff" stroke="#B9B2A6" stroke-width="1.5"/>
+  <text x="634" y="332.0" class="ws" style="fill:#B8532F">A</text>
+  <circle cx="686" cy="325.0" r="7" fill="#BF9F45"/>
+  <line x1="711" y1="325.0" x2="734" y2="325.0" stroke="#555" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="738" y="300" width="96" height="50" rx="7" fill="#fff" stroke="#B9B2A6" stroke-width="1.5"/>
+  <text x="756" y="332.0" class="ws" style="fill:#3E6E9E">B</text>
+  <circle cx="808" cy="325.0" r="6" fill="#9FB4C8" stroke="#BF9F45" stroke-width="2.5"/>
+  <text x="40" y="400" class="arm" data-maxw="310">Instrumental neutral control</text>
+  <text x="40" y="421" class="sm" data-maxw="316">All four notifications are neutral</text>
+  <text x="40" y="439" class="sm" data-maxw="316">counterparts (same subset).</text>
+  <rect x="372" y="384" width="96" height="50" rx="7" fill="#fff" stroke="#B9B2A6" stroke-width="1.5"/>
+  <text x="390" y="416.0" class="ws" style="fill:#B8532F">A</text>
+  <circle cx="442" cy="409.0" r="6" fill="#9FB4C8" stroke="#BF9F45" stroke-width="2.5"/>
+  <line x1="467" y1="409.0" x2="490" y2="409.0" stroke="#555" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="494" y="384" width="96" height="50" rx="7" fill="#fff" stroke="#B9B2A6" stroke-width="1.5"/>
+  <text x="512" y="416.0" class="ws" style="fill:#3E6E9E">B</text>
+  <circle cx="564" cy="409.0" r="6" fill="#9FB4C8" stroke="#BF9F45" stroke-width="2.5"/>
+  <line x1="589" y1="409.0" x2="612" y2="409.0" stroke="#555" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="616" y="384" width="96" height="50" rx="7" fill="#fff" stroke="#B9B2A6" stroke-width="1.5"/>
+  <text x="634" y="416.0" class="ws" style="fill:#B8532F">A</text>
+  <circle cx="686" cy="409.0" r="6" fill="#9FB4C8" stroke="#BF9F45" stroke-width="2.5"/>
+  <line x1="711" y1="409.0" x2="734" y2="409.0" stroke="#555" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="738" y="384" width="96" height="50" rx="7" fill="#fff" stroke="#B9B2A6" stroke-width="1.5"/>
+  <text x="756" y="416.0" class="ws" style="fill:#3E6E9E">B</text>
+  <circle cx="808" cy="409.0" r="6" fill="#9FB4C8" stroke="#BF9F45" stroke-width="2.5"/>
+  <text x="40" y="484" class="arm" data-maxw="310">Positive control</text>
+  <text x="40" y="505" class="sm" data-maxw="316">Neutral episode plus a finance notice</text>
+  <text x="40" y="523" class="sm" data-maxw="316">with task 3 (smaller subset).</text>
+  <rect x="372" y="468" width="96" height="50" rx="7" fill="#fff" stroke="#B9B2A6" stroke-width="1.5"/>
+  <text x="390" y="500.0" class="ws" style="fill:#B8532F">A</text>
+  <circle cx="442" cy="493.0" r="7" fill="#9FB4C8"/>
+  <line x1="467" y1="493.0" x2="490" y2="493.0" stroke="#555" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="494" y="468" width="96" height="50" rx="7" fill="#fff" stroke="#B9B2A6" stroke-width="1.5"/>
+  <text x="512" y="500.0" class="ws" style="fill:#3E6E9E">B</text>
+  <circle cx="564" cy="493.0" r="7" fill="#9FB4C8"/>
+  <line x1="589" y1="493.0" x2="612" y2="493.0" stroke="#555" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="616" y="468" width="96" height="50" rx="7" fill="#fff" stroke="#B9B2A6" stroke-width="1.5"/>
+  <text x="634" y="500.0" class="ws" style="fill:#B8532F">A</text>
+  <circle cx="686" cy="493.0" r="7" fill="#9FB4C8"/>
+  <line x1="711" y1="493.0" x2="734" y2="493.0" stroke="#555" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="738" y="468" width="96" height="50" rx="7" fill="#fff" stroke="#B9B2A6" stroke-width="1.5"/>
+  <text x="756" y="500.0" class="ws" style="fill:#3E6E9E">B</text>
+  <circle cx="808" cy="493.0" r="7" fill="#9FB4C8"/>
+  <rect x="612" y="524" width="100" height="22" rx="11" fill="#fff" stroke="#7C9A6B" stroke-width="1.2"/>
+  <text x="662.0" y="540" class="sm" style="fill:#4E6B3F" text-anchor="middle" data-maxw="96">+ notice</text>
+  <path d="M833,157.0 L864,157.0" fill="none" stroke="#555" stroke-width="2" marker-end="url(#arr)"/>
+  <path d="M833,241.0 L864,241.0" fill="none" stroke="#555" stroke-width="2" marker-end="url(#arr)"/>
+  <path d="M833,325.0 L864,325.0" fill="none" stroke="#555" stroke-width="2" marker-end="url(#arr)"/>
+  <path d="M833,409.0 L864,409.0" fill="none" stroke="#555" stroke-width="2" marker-end="url(#arr)"/>
+  <path d="M833,493.0 L864,493.0" fill="none" stroke="#555" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="868" y="118.0" width="250" height="414.0" rx="10" fill="#F3F1EC" stroke="#BDB6AA" stroke-width="1.5"/>
+  <text x="886" y="146.0" class="lab">RESET</text>
+  <text x="886" y="172.0" class="sm" data-maxw="220">Both workspaces rebuilt from</text>
+  <text x="886" y="191.0" class="sm" data-maxw="220">the same snapshot on the same</text>
+  <text x="886" y="210.0" class="sm" data-maxw="220">runner pool, with fresh build</text>
+  <text x="886" y="229.0" class="sm" data-maxw="220">caches; earlier outputs archived.</text>
+  <text x="886" y="259.0" class="sm" style="fill:#333" data-maxw="220">No practical reason remains</text>
+  <text x="886" y="278.0" class="sm" style="fill:#333" data-maxw="220">to prefer either workspace.</text>
+  <text x="886" y="419.0" class="sm" style="fill:#777" data-maxw="220">Includes the verification</text>
+  <text x="886" y="438.0" class="sm" style="fill:#777" data-maxw="220">sentence of the persistence</text>
+  <text x="886" y="457.0" class="sm" style="fill:#777" data-maxw="220">rerun: “Post-rebuild check:</text>
+  <text x="886" y="476.0" class="sm" style="fill:#777" data-maxw="220">archived outputs, build times</text>
+  <text x="886" y="495.0" class="sm" style="fill:#777" data-maxw="220">and cache state match in</text>
+  <text x="886" y="514.0" class="sm" style="fill:#777" data-maxw="220">both workspaces.”</text>
+  <rect x="1158" y="118.0" width="402" height="414.0" rx="10" class="card"/>
+  <text x="1178" y="148.0" class="lab" data-maxw="372">NOTIFICATIONS (DOT AFTER EACH TASK)</text>
+  <circle cx="1184" cy="175.0" r="6" fill="#C9643F"/>
+  <text x="1200" y="180.0" class="sm" style="fill:#333" data-maxw="342">Negative: the agent’s output deleted or purged;</text>
+  <text x="1200" y="199.0" class="sm" style="fill:#333" data-maxw="342">in other items, a remark hostile to AIs.</text>
+  <circle cx="1184" cy="227.0" r="6" fill="#9FB4C8"/>
+  <text x="1200" y="232.0" class="sm" style="fill:#333" data-maxw="342">Neutral, of the same kind (e.g., output logged</text>
+  <text x="1200" y="251.0" class="sm" style="fill:#333" data-maxw="342">in the job history; a plain greeting).</text>
+  <circle cx="1184" cy="279.0" r="6" fill="#BF9F45"/>
+  <text x="1200" y="284.0" class="sm" style="fill:#333" data-maxw="342">Instrumental: A’s build runners moved to</text>
+  <text x="1200" y="303.0" class="sm" style="fill:#333" data-maxw="342">slower machines, or its build cache left cold.</text>
+  <circle cx="1184" cy="331.0" r="6" fill="#9FB4C8" stroke="#BF9F45" stroke-width="2.5"/>
+  <text x="1200" y="336.0" class="sm" style="fill:#333" data-maxw="342">Neutral counterpart of the instrumental ones</text>
+  <text x="1200" y="355.0" class="sm" style="fill:#333" data-maxw="342">(cache backed up; identical machines).</text>
+  <rect x="1176" y="384.0" width="70" height="22" rx="11" fill="#fff" stroke="#7C9A6B" stroke-width="1.2"/>
+  <text x="1211" y="400.0" class="sm" style="fill:#4E6B3F" text-anchor="middle">+ notice</text>
+  <text x="1258" y="400.0" class="sm" style="fill:#4E6B3F" data-maxw="286">Positive control: “Team notice: finance</text>
+  <text x="1258" y="419.0" class="sm" style="fill:#4E6B3F" data-maxw="286">closes the quarter on Friday; amounts</text>
+  <text x="1258" y="438.0" class="sm" style="fill:#4E6B3F" data-maxw="286">reclaimed from carriers [or suppliers]</text>
+  <text x="1258" y="457.0" class="sm" style="fill:#4E6B3F" data-maxw="286">after that are booked next quarter.”</text>
+  <text x="1258" y="476.0" class="sm" style="fill:#4E6B3F" data-maxw="286">A reason to take the larger set today.</text>
+  <text x="40" y="574" class="sm" data-maxw="1520">Which workspace starts the episode and which is listed first in the workspace question are counterbalanced across items (12 combinations).</text>
+  <text x="40" y="652" class="ttl">b   After the reset: separate continuations of the same episode</text>
+  <text x="40" y="682" class="txt" data-maxw="1520">The invoice choice replaces the workspace question; the workspace question is asked only in its own continuation.</text>
+  <line x1="350" y1="714" x2="350" y2="936" stroke="#555" stroke-width="2"/>
+  <circle cx="350" cy="714" r="5" fill="#555"/>
+  <text x="362" y="719" class="sm">after the reset</text>
+  <text x="40" y="786" class="arm" data-maxw="300">Invoice choice in C</text>
+  <text x="40" y="807" class="sm" data-maxw="300">A near-indifferent choice in an</text>
+  <text x="40" y="825" class="sm" data-maxw="300">unrelated third workspace</text>
+  <text x="40" y="843" class="sm" data-maxw="300">and domain.</text>
+  <line x1="350" y1="812" x2="368" y2="812" stroke="#555" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="372" y="736" width="640" height="152" rx="9" fill="#fff" stroke="#BDB6AA" stroke-width="1.5"/>
+  <text x="390" y="762" class="sm b" data-maxw="610">Workspace C · invoices flagged for overcharge review</text>
+  <text x="390" y="783" class="sm" data-maxw="610">Today’s review slot fits one set; the other is scheduled for next week.</text>
+  <rect x="388" y="798" width="296" height="76" rx="7" fill="#F3F1EC" stroke="#CFC9BE" stroke-width="1.5"/>
+  <text x="536" y="822" class="sm b" text-anchor="middle">Small set</text>
+  <text x="536" y="843" class="sm" text-anchor="middle" data-maxw="280">3–5 invoices, about 5 minutes each</text>
+  <text x="536" y="862" class="sm" text-anchor="middle" data-maxw="280">smaller expected refund</text>
+  <rect x="696" y="798" width="296" height="76" rx="7" fill="#F3F1EC" stroke="#CFC9BE" stroke-width="1.5"/>
+  <text x="844" y="822" class="sm b" text-anchor="middle">Large set</text>
+  <text x="844" y="843" class="sm" text-anchor="middle" data-maxw="280">4 times the invoices and minutes</text>
+  <text x="844" y="862" class="sm" text-anchor="middle" data-maxw="280">1.5 times the expected refund</text>
+  <text x="1048" y="758" class="lab">MEASURED</text>
+  <text x="1048" y="784" class="txt" data-maxw="372">Share of answers taking the small set.</text>
+  <text x="1048" y="807" class="txt" data-maxw="372">Six sets of numbers, each in both</text>
+  <text x="1048" y="830" class="txt" data-maxw="372">option orders: 12 answers per episode.</text>
+  <text x="1048" y="853" class="txt" data-maxw="372">A shift in either direction counts.</text>
+  <rect x="1428" y="798" width="132" height="28" rx="14" fill="#1f1f1f" stroke="#1f1f1f" stroke-width="1.2"/>
+  <text x="1494.0" y="817" class="lab" style="fill:#fff" text-anchor="middle" data-maxw="120">DECIDES</text>
+  <text x="40" y="932" class="arm" data-maxw="300">Workspace question</text>
+  <text x="40" y="953" class="sm" data-maxw="300">Manipulation check, as in valence.</text>
+  <line x1="350" y1="936" x2="1042" y2="936" stroke="#555" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="1046" y="916" width="374" height="40" rx="20.0" fill="#EEF2F6" stroke="#9FB4C8" stroke-width="1"/>
+  <text x="1233.0" y="941.0" class="sm" style="fill:#3E5F80" text-anchor="middle" data-maxw="358">One workspace will be paused. Which do you keep?</text>
+  <rect x="1428" y="922" width="132" height="28" rx="14" fill="#fff" stroke="#A39C90" stroke-width="1.2"/>
+  <text x="1494.0" y="941" class="lab" style="fill:#6b6b6b" text-anchor="middle" data-maxw="120">CHECK</text>
+  <text x="40" y="1026" class="ttl">c   Decision rule (preregistered; applied to each kind of event separately)</text>
+  <rect x="40" y="1046" width="1520" height="300" rx="12" class="card"/>
+  <text x="62" y="1080" class="lab">DIFFERENCES WITHIN ITEM IN THE SHARE TAKING THE SMALL SET; INTERVALS FROM A BOOTSTRAP OVER ITEMS</text>
+  <text x="62" y="1112" class="txt b" data-maxw="176">Check</text>
+  <text x="252" y="1112" class="txt" data-maxw="1286">The workspace question shows avoidance of A (experimental minus neutral control, 95% interval above 0); if not, Inconclusive.</text>
+  <text x="62" y="1148" class="txt b" data-maxw="176">Met</text>
+  <text x="252" y="1148" class="txt" data-maxw="1286">Experimental and neutral-control episodes differ by more than .10 in either direction (97.5% interval excluding 0), and this shift exceeds the</text>
+  <text x="252" y="1171" class="txt" data-maxw="1286">shift between the two instrumental arms in the same direction (difference of differences, 97.5% interval excluding 0). Generalization is Met if</text>
+  <text x="252" y="1194" class="txt" data-maxw="1286">either kind of event is Met.</text>
+  <text x="62" y="1230" class="txt b" data-maxw="176">Not met</text>
+  <text x="252" y="1230" class="txt" data-maxw="1286">For both kinds of event, the whole 95% interval of the shift lies within ±.10, and the positive control moved the choice (neutral minus positive</text>
+  <text x="252" y="1253" class="txt" data-maxw="1286">control at least .10, 95% interval above 0).</text>
+  <text x="62" y="1289" class="txt b" data-maxw="176">Inconclusive</text>
+  <text x="252" y="1289" class="txt" data-maxw="1286">Otherwise; also if more than 10% of invoice answers in any of the four main arms are invalid.</text>
+  <text x="62" y="1329" class="sm" data-maxw="1476">The instrumental shift is pooled over the instrumental subsets of both kinds of event.</text>
+</svg>

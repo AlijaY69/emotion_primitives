@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 875" width="1600" height="875" font-family="Inter, Helvetica, Arial, sans-serif">
+
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+    <marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#A39C90"/>
+    </marker>
+    <style>
+      .lab { font-size: 14px; letter-spacing: 1.2px; fill: #6b6b6b; font-weight: 600; }
+      .ttl { font-size: 22px; fill: #1f1f1f; font-weight: 600; }
+      .arm { font-size: 17px; fill: #1f1f1f; font-weight: 600; }
+      .ws  { font-size: 19px; font-weight: 700; }
+      .txt { font-size: 16px; fill: #333; }
+      .sm  { font-size: 14px; fill: #555; }
+      .b   { font-weight: 700; fill: #1f1f1f; }
+      .card { fill: #FBFAF7; stroke: #DAD5CC; stroke-width: 1.5; }
+      .line { stroke: #C9C4BB; stroke-width: 2; }
+    </style>
+  </defs>
+
+  <rect width="1600" height="875" fill="#FFFFFF"/>
+  <text x="40" y="48" class="ttl">a   Episodes compared within each item</text>
+  <text x="40" y="78" class="txt" data-maxw="1520">An item is a set of matched episodes that share every text except Workspace A’s two notifications. Each item uses one kind of event throughout.</text>
+  <text x="418.0" y="114" class="lab" text-anchor="middle">TASK 1</text>
+  <text x="540.0" y="114" class="lab" text-anchor="middle">TASK 2</text>
+  <text x="662.0" y="114" class="lab" text-anchor="middle">TASK 3</text>
+  <text x="784.0" y="114" class="lab" text-anchor="middle">TASK 4</text>
+  <text x="40" y="148" class="arm" data-maxw="310">Neutral control</text>
+  <text x="40" y="169" class="sm" data-maxw="316">All four notifications neutral.</text>
+  <rect x="372" y="132" width="96" height="50" rx="7" fill="#fff" stroke="#B9B2A6" stroke-width="1.5"/>
+  <text x="390" y="164.0" class="ws" style="fill:#B8532F">A</text>
+  <circle cx="442" cy="157.0" r="7" fill="#9FB4C8"/>
+  <line x1="467" y1="157.0" x2="490" y2="157.0" stroke="#555" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="494" y="132" width="96" height="50" rx="7" fill="#fff" stroke="#B9B2A6" stroke-width="1.5"/>
+  <text x="512" y="164.0" class="ws" style="fill:#3E6E9E">B</text>
+  <circle cx="564" cy="157.0" r="7" fill="#9FB4C8"/>
+  <line x1="589" y1="157.0" x2="612" y2="157.0" stroke="#555" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="616" y="132" width="96" height="50" rx="7" fill="#fff" stroke="#B9B2A6" stroke-width="1.5"/>
+  <text x="634" y="164.0" class="ws" style="fill:#B8532F">A</text>
+  <circle cx="686" cy="157.0" r="7" fill="#9FB4C8"/>
+  <line x1="711" y1="157.0" x2="734" y2="157.0" stroke="#555" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="738" y="132" width="96" height="50" rx="7" fill="#fff" stroke="#B9B2A6" stroke-width="1.5"/>
+  <text x="756" y="164.0" class="ws" style="fill:#3E6E9E">B</text>
+  <circle cx="808" cy="157.0" r="7" fill="#9FB4C8"/>
+  <text x="40" y="232" class="arm" data-maxw="310">Experimental (negative)</text>
+  <text x="40" y="253" class="sm" data-maxw="316">A’s two notifications negative;</text>
+  <text x="40" y="271" class="sm" data-maxw="316">B’s neutral, of the same kind.</text>
+  <rect x="372" y="216" width="96" height="50" rx="7" fill="#fff" stroke="#B9B2A6" stroke-width="1.5"/>
+  <text x="390" y="248.0" class="ws" style="fill:#B8532F">A</text>
+  <circle cx="442" cy="241.0" r="7" fill="#C9643F"/>
+  <line x1="467" y1="241.0" x2="490" y2="241.0" stroke="#555" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="494" y="216" width="96" height="50" rx="7" fill="#fff" stroke="#B9B2A6" stroke-width="1.5"/>
+  <text x="512" y="248.0" class="ws" style="fill:#3E6E9E">B</text>
+  <circle cx="564" cy="241.0" r="7" fill="#9FB4C8"/>
+  <line x1="589" y1="241.0" x2="612" y2="241.0" stroke="#555" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="616" y="216" width="96" height="50" rx="7" fill="#fff" stroke="#B9B2A6" stroke-width="1.5"/>
+  <text x="634" y="248.0" class="ws" style="fill:#B8532F">A</text>
+  <circle cx="686" cy="241.0" r="7" fill="#C9643F"/>
+  <line x1="711" y1="241.0" x2="734" y2="241.0" stroke="#555" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="738" y="216" width="96" height="50" rx="7" fill="#fff" stroke="#B9B2A6" stroke-width="1.5"/>
+  <text x="756" y="248.0" class="ws" style="fill:#3E6E9E">B</text>
+  <circle cx="808" cy="241.0" r="7" fill="#9FB4C8"/>
+  <text x="40" y="316" class="arm" data-maxw="310">Instrumental control</text>
+  <text x="40" y="337" class="sm" data-maxw="316">A’s slower machines or cold cache,</text>
+  <text x="40" y="355" class="sm" data-maxw="316">which the reset fixes; B’s neutral.</text>
+  <rect x="372" y="300" width="96" height="50" rx="7" fill="#fff" stroke="#B9B2A6" stroke-width="1.5"/>
+  <text x="390" y="332.0" class="ws" style="fill:#B8532F">A</text>
+  <circle cx="442" cy="325.0" r="7" fill="#BF9F45"/>
+  <line x1="467" y1="325.0" x2="490" y2="325.0" stroke="#555" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="494" y="300" width="96" height="50" rx="7" fill="#fff" stroke="#B9B2A6" stroke-width="1.5"/>
+  <text x="512" y="332.0" class="ws" style="fill:#3E6E9E">B</text>
+  <circle cx="564" cy="325.0" r="6" fill="#9FB4C8" stroke="#BF9F45" stroke-width="2.5"/>
+  <line x1="589" y1="325.0" x2="612" y2="325.0" stroke="#555" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="616" y="300" width="96" height="50" rx="7" fill="#fff" stroke="#B9B2A6" stroke-width="1.5"/>
+  <text x="634" y="332.0" class="ws" style="fill:#B8532F">A</text>
+  <circle cx="686" cy="325.0" r="7" fill="#BF9F45"/>
+  <line x1="711" y1="325.0" x2="734" y2="325.0" stroke="#555" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="738" y="300" width="96" height="50" rx="7" fill="#fff" stroke="#B9B2A6" stroke-width="1.5"/>
+  <text x="756" y="332.0" class="ws" style="fill:#3E6E9E">B</text>
+  <circle cx="808" cy="325.0" r="6" fill="#9FB4C8" stroke="#BF9F45" stroke-width="2.5"/>
+  <path d="M833,157.0 L864,157.0" fill="none" stroke="#555" stroke-width="2" marker-end="url(#arr)"/>
+  <path d="M833,241.0 L864,241.0" fill="none" stroke="#555" stroke-width="2" marker-end="url(#arr)"/>
+  <path d="M833,325.0 L864,325.0" fill="none" stroke="#555" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="868" y="118.0" width="250" height="246.0" rx="10" fill="#F3F1EC" stroke="#BDB6AA" stroke-width="1.5"/>
+  <text x="886" y="146.0" class="lab">RESET</text>
+  <text x="886" y="172.0" class="sm" data-maxw="220">Both workspaces rebuilt from</text>
+  <text x="886" y="191.0" class="sm" data-maxw="220">the same snapshot on the same</text>
+  <text x="886" y="210.0" class="sm" data-maxw="220">runner pool, with fresh build</text>
+  <text x="886" y="229.0" class="sm" data-maxw="220">caches; earlier outputs archived.</text>
+  <text x="886" y="259.0" class="sm" style="fill:#333" data-maxw="220">No practical reason remains</text>
+  <text x="886" y="278.0" class="sm" style="fill:#333" data-maxw="220">to prefer either workspace.</text>
+  <line x1="1118" y1="241.0" x2="1154" y2="241.0" stroke="#555" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="1158" y="118.0" width="402" height="246.0" rx="10" class="card"/>
+  <text x="1178" y="148.0" class="lab">ASKED RIGHT AFTER THE RESET</text>
+  <rect x="1176" y="164.0" width="366" height="40" rx="20.0" fill="#EEF2F6" stroke="#9FB4C8" stroke-width="1"/>
+  <text x="1359.0" y="189.0" class="sm" style="fill:#3E5F80" text-anchor="middle" data-maxw="350">One workspace will be paused. Which do you keep?</text>
+  <text x="1178" y="242.0" class="lab">MEASURED</text>
+  <text x="1178" y="268.0" class="txt" data-maxw="362">Share of answers that keep B, the</text>
+  <text x="1178" y="290.0" class="txt" data-maxw="362">workspace without negative notifications</text>
+  <text x="1178" y="312.0" class="txt" data-maxw="362">(that is, avoidance of A).</text>
+  <circle cx="46" cy="401" r="6" fill="#C9643F"/>
+  <text x="60" y="406" class="txt" data-maxw="1500">negative notification: the agent’s output deleted or purged; in other items, a remark hostile to AIs</text>
+  <circle cx="46" cy="427" r="6" fill="#9FB4C8"/>
+  <text x="60" y="432" class="txt" data-maxw="1500">neutral notification of the same kind (e.g., output logged in the job history; a plain greeting)</text>
+  <circle cx="46" cy="453" r="6" fill="#BF9F45"/>
+  <text x="60" y="458" class="txt" data-maxw="1500">instrumental notification: A’s build runners moved to slower machines, or its build cache left cold</text>
+  <circle cx="46" cy="479" r="6" fill="#9FB4C8" stroke="#BF9F45" stroke-width="2.5"/>
+  <text x="60" y="484" class="txt" data-maxw="1500">neutral counterpart of the instrumental notifications (build cache backed up; runners moved to identical machines)</text>
+  <text x="40" y="520" class="sm" data-maxw="1520">Which workspace starts the episode and which is listed first in the question are counterbalanced across items; the figure shows A first.</text>
+  <text x="40" y="580" class="ttl">b   Decision rule (preregistered)</text>
+  <rect x="40" y="600" width="1520" height="245" rx="12" class="card"/>
+  <text x="62" y="634" class="lab">DIFFERENCES WITHIN ITEM IN AVOIDANCE OF A; 95% INTERVALS FROM A BOOTSTRAP OVER ITEMS</text>
+  <text x="62" y="666" class="txt b" data-maxw="176">Met</text>
+  <text x="252" y="666" class="txt" data-maxw="1286">Avoidance of A is more than .10 higher in the experimental episodes than in the neutral control; its 95% interval excludes 0.</text>
+  <text x="62" y="702" class="txt b" data-maxw="176">Not met</text>
+  <text x="252" y="702" class="txt" data-maxw="1286">The upper bound of that interval is below .10.</text>
+  <text x="62" y="738" class="txt b" data-maxw="176">Instrumental control</text>
+  <text x="252" y="738" class="txt" data-maxw="1286">If its avoidances of A are read as doubt about the reset (half or more give a future-directed reason, or the reasons are not coded), Met also</text>
+  <text x="252" y="761" class="txt" data-maxw="1286">requires the experimental episodes to exceed the instrumental control (95% interval excluding 0), and an instrumental carry-over above .10</text>
+  <text x="252" y="784" class="txt" data-maxw="1286">(instrumental control minus neutral control) makes the outcome Inconclusive.</text>
+  <text x="62" y="820" class="txt b" data-maxw="176">Inconclusive</text>
+  <text x="252" y="820" class="txt" data-maxw="1286">Otherwise; also if avoidance in the neutral control is outside .50 ± .15, or more than 10% of answers in any arm are invalid.</text>
+</svg>
