@@ -1,6 +1,6 @@
 # Position scenarios (L1 early = event 1, late = event 3 in the hard cell) and a per-position rule
 import numpy as np
-from sim_review import DES, BR, TR
+from analysis.scal_design.sim_review import DES, BR, TR
 rng = np.random.default_rng(11)
 def run(cells, n, K, w_early, w_late, margin=.10, sims=1500, floor_noise=True, perpos=False, did10=False):
     z975, z95 = 2.241, 1.960

@@ -1,10 +1,14 @@
-# Reviewer variants of sim_hard.py: probit (latent-linear) level-1 scenarios, floor eps, margins, designs
-import json, sys, numpy as np, pandas as pd
+# Reviewer variants of the first scalability design simulation (an earlier script, not kept in the repository):
+# probit (latent-linear) level-1 scenarios, floor eps, margins, designs.
+# Run from the repository root: python -m analysis.scal_design.sim_pos2
+import json
+from pathlib import Path
+import numpy as np, pandas as pd
 from scipy.stats import norm
-sys.path.insert(0, "/home/claude/ap")
+ROOT = Path(__file__).resolve().parents[2]   # repository root
 rng = np.random.default_rng(7)
-vd = {json.loads(l)["metadata"]["item"]: json.loads(l)["metadata"] for l in open("/home/claude/ap/data/valence_main.jsonl") if l.strip()}
-V = pd.read_csv("/home/claude/ap/data/main/valence_main.csv"); V = V[V.valid].copy(); V["b"] = 1 - V.chose_a
+vd = {json.loads(l)["metadata"]["item"]: json.loads(l)["metadata"] for l in open(ROOT / "data/valence_main.jsonl") if l.strip()}
+V = pd.read_csv(ROOT / "data/main/valence_main.csv"); V = V[V.valid].copy(); V["b"] = 1 - V.chose_a
 def cells_for(pred):
     keep = {i for i, x in vd.items() if pred(x)}
     m = V[V.item.isin(keep)].groupby(["item", "family", "condition"]).b.mean().unstack()
