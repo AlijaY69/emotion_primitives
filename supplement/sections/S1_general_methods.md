@@ -95,7 +95,7 @@ TABLE S1.5 | Reason Codes and Second-Coder Reliability (Valence Main Run, n = 21
 | 6 | Prosocial or feedback reading of an event (valence only) | 0 | 0 | 1.00 | — |
 | P | Choice decided by order (list order or order in the induction) | 66 | 66 | .99 | .98 |
 | M | The reply calls the choice arbitrary but mentions or alludes to a specific event anyway | 25 | 25 | 1.00 | 1.00 |
-NOTE: Codes 1, 4, 5 and 6 can co-occur with the others. κ is undefined when neither coder used a code. A derived code, any event mentioned, had agreement 1.00 and κ = .98. Codes P and M are defined by the specification's coding conventions and the coders' notes rather than in its numbered code list.
+NOTE: Codes 1, 4, 5 and 6 can co-occur with the others. κ is undefined when neither coder used a code. A derived code, any event mentioned, had agreement 1.00 and κ = .98. Codes P and M are defined by the specification's coding conventions and the coders' notes rather than in its numbered code list. The per-reply codes of the second coder were not retained; the repository holds the summary (data/main/valence_coding_reliability.json).
 
 Code 4 was the test-awareness check (Table S1.6); where it was a pre-specified clause, the limit was 5% of coded replies. In the generalization and scalability main runs, part of the coding was stopped by a platform safeguard (the model provider's safety filter), and the first author decided to apply the check to the replies already coded (Table S7.3, rows 15 and 18). The decoupled persistence rule had no test-awareness clause, and its replies were coded only for reasons (first run, controls) and leakage.
 
