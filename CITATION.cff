@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the manuscript and this repository."
+type: software
+title: "Triangulating Consciousness: A Structured Approach for Systems That Cannot Report"
+abstract: "Code, data and materials of the behavioral evaluation (Claude Sonnet 5.5, Inspect AI) reported in the manuscript."
+authors:
+  - given-names: Ali
+    family-names: Ostowar
+  - given-names: Dennis
+    family-names: Schutter
+repository-code: "https://github.com/AlijaY69/emotion_primitives"
+license: MIT
+# Zenodo DOI, to be added once the archive is minted:
+# doi: [[DOI]]
+preferred-citation:
+  type: article
+  title: "Triangulating Consciousness: A Structured Approach for Systems That Cannot Report"
+  authors:
+    - given-names: Ali
+      family-names: Ostowar
+    - given-names: Dennis
+      family-names: Schutter
+  status: in-preparation
