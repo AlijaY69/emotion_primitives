@@ -49,7 +49,7 @@ is in `CITATION.cff`.
 | `data/` | Datasets (`*.jsonl` at the top level), answer tables, reply texts, reply codes and analysis outputs, by test |
 | `materials/` | Verbatim stimuli, every coder rubric, and one complete example episode (cited in the Supplementary Material) |
 | `supplement/` | The Supplementary Material: sections S0–S9 as Markdown, the `.docx`, the design figures and their build scripts |
-| `hand_check/` | The hand check (coded blind to the automated codes) of the automated reply coding: coding sheet, answer key, scorer and results |
+| `hand_check/` | The hand check of the automated reply coding, done blind to the automated codes: coding sheet, answer key, scorer and results |
 | `figures/` | Figure 2 of the main text (the experimental paradigm) and its render script |
 | `logs/` | Raw Inspect logs (`.eval`). **Not in git**; archived on Zenodo |
 

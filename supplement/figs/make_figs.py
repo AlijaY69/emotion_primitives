@@ -1,4 +1,4 @@
-# Supplementary design figures S3-S6, in the visual style of main-text Figure 1.
+# Supplementary design figures S3-S6, in the visual style of main-text Figure 2.
 # Usage: python3 make_figs.py  -> S3_valence.svg ... S6_generalization.svg in this folder.
 from pathlib import Path
 from xml.sax.saxutils import escape

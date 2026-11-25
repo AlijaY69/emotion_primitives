@@ -136,4 +136,4 @@ python -m inspect_ai eval src/scalability/task.py --model anthropic/claude-sonne
 python -m analysis.scalability logs/<file>.eval --out data/scalability/main --codes <codes file>
 ```
 
-Commands for every round are in the README. Builders are deterministic given their seeds and analyses reproduce exactly from a log; a new run reproduces the design, not the individual answers.
+Commands for every round are in RUNNING.md in the repository. Builders are deterministic given their seeds and analyses reproduce exactly from a log; a new run reproduces the design, not the individual answers.
