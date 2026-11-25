@@ -37,7 +37,7 @@ is in `CITATION.cff`.
 | `materials/` | Verbatim stimuli, every coder rubric, and one complete example episode (cited in the Supplementary Material) |
 | `supplement/` | The Supplementary Material: sections S0–S9 as Markdown, the `.docx`, the design figures and their build scripts |
 | `hand_check/` | The blind hand check of the automated reply coding: coding sheet, answer key, scorer and results |
-| `figures/` | Figure 1 of the main text and its render script |
+| `figures/` | Figure 2 of the main text (the experimental paradigm) and its render script |
 | `logs/` | Raw Inspect logs (`.eval`). **Not in git**; archived on Zenodo |
 
 ## Reproducing the analyses from the logs
