@@ -55,8 +55,7 @@ is in `CITATION.cff`.
 
 ## Reproducing the analyses from the logs
 
-Every analysis starts from a raw Inspect log. The logs are not committed; download them from Zenodo
-([[DOI]]) into `logs/`. Run all commands from the repository root. Each analysis prints its report (saved
+Every analysis starts from a raw Inspect log. Raw logs will be archived on Zenodo on publication; available from the authors on request. Run all commands from the repository root. Each analysis prints its report (saved
 in the repository as `<out>_analysis.txt`) and writes `<out>.csv` and `<out>_texts.jsonl`.
 
 ```bash
